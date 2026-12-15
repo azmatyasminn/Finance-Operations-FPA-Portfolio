@@ -1,0 +1,78 @@
+# Power BI model metadata read from the refreshed model (TMSCHEMA DMVs), 05-Dec-2026
+## Measures (State 1 = Ready)
+Name	State	ErrorMessage
+Revenue	1	
+COGS	1	
+Gross Profit	1	
+Gross Margin %	1	
+Operating Expenses	1	
+Operating Profit	1	
+Operating Margin %	1	
+Finance Cost	1	
+Profit Before Tax	1	
+Tax Provision	1	
+Net Profit	1	
+Net Margin %	1	
+P&L Amount	1	
+AR Outstanding	1	
+AR Overdue	1	
+AR Overdue %	1	
+AR Max Days Overdue	1	
+DSO (days)	1	
+AP Outstanding	1	
+AP Overdue	1	
+AP Overdue %	1	
+AP Max Days Overdue	1	
+DPO (days)	1	
+Revenue Budget	1	
+Revenue Variance	1	
+Revenue Variance %	1	
+Expense Budget	1	
+Actual Expense	1	
+Expense Variance	1	
+Expense Variance %	1	
+Expense Status	1	
+Cash Inflows	1	
+Cash Outflows	1	
+Net Cash Flow	1	
+Opening Cash	1	
+Closing Cash	1	
+Bank Closing Balance	1	
+Book vs Bank Difference	1	
+Rec: Bank Balance	1	
+Rec: Deposits in Transit	1	
+Rec: Outstanding Cheques	1	
+Rec: Adjusted Bank Balance	1	
+Rec: Book Balance	1	
+Rec: Bank Items Not in Books	1	
+Rec: Cashbook Error Correction	1	
+Rec: Adjusted Book Balance	1	
+Rec: Difference	1	
+Rec: Status	1	
+Rec: Exceptions	1	
+Exception Amount	1	
+Forecast Inflows	1	
+Forecast GST Payable	1	
+Forecast Outflows	1	
+Forecast Closing Cash	1	
+Duplicate Invoices	1	
+Invoices Loaded	1	
+Sales Total incl GST	1	
+
+## Relationships
+ID	IsActive	State
+64	True	1
+65	True	1
+66	True	1
+67	True	1
+68	True	1
+69	True	1
+70	True	1
+71	True	1
+72	True	1
+73	True	1
+74	True	1
+75	True	1
+76	True	1
+77	True	1
+78	True	1

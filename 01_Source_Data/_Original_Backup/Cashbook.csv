@@ -1,0 +1,284 @@
+BookTxnID,Date,Description,Debit,Credit,Reference,TxnType
+CB-00001,2025-04-03,"Software Subscriptions - ERP, e-commerce platform & cloud subscriptions Apr-2025",0.00,108821.96,EXP-0001,Expense Payment
+CB-00002,2025-04-07,Rent - Warehouse & office rent Apr-2025,0.00,259600.00,EXP-0002,Expense Payment
+CB-00003,2025-04-07,Finance Cost - Loan Interest - Interest on working capital loan Apr-2025,0.00,43750.00,EXP-0003,Expense Payment
+CB-00004,2025-04-09,Utilities - Electricity & water Apr-2025,0.00,94587.62,EXP-0004,Expense Payment
+CB-00005,2025-04-18,Digital Advertising - Online ads & marketplace promotions Apr-2025,0.00,196984.48,EXP-0005,Expense Payment
+CB-00006,2025-04-23,Travel & Conveyance - Sales team travel Q1,0.00,84021.00,EXP-0006,Expense Payment
+CB-00007,2025-04-30,Salaries & Wages - Salary payout Apr-2025,0.00,264479.00,EXP-0007,Expense Payment
+CB-00008,2025-04-30,Salaries & Wages - Salary payout Apr-2025,0.00,297892.00,EXP-0008,Expense Payment
+CB-00009,2025-04-30,Salaries & Wages - Salary payout Apr-2025,0.00,203534.00,EXP-0009,Expense Payment
+CB-00010,2025-04-30,Bank Charges - Bank charges Apr-2025,0.00,2046.12,EXP-0010,Expense Payment
+CB-00011,2025-04-30,Salaries & Wages - Salary payout Apr-2025,0.00,132048.00,EXP-0011,Expense Payment
+CB-00012,2025-04-30,Salaries & Wages - Salary payout Apr-2025,0.00,75707.00,EXP-0012,Expense Payment
+CB-00013,2025-05-05,Rent - Warehouse & office rent May-2025,0.00,259600.00,EXP-0013,Expense Payment
+CB-00014,2025-05-05,"Software Subscriptions - ERP, e-commerce platform & cloud subscriptions May-2025",0.00,110427.94,EXP-0014,Expense Payment
+CB-00015,2025-05-05,Payment to PackRight Corrugators against BILL-2526-0002,0.00,96170.00,PAY-0001,Vendor Payment
+CB-00016,2025-05-06,Payment to CloudNine IT Services against BILL-2526-0004,0.00,66434.00,PAY-0002,Vendor Payment
+CB-00017,2025-05-07,Finance Cost - Loan Interest - Interest on working capital loan May-2025,0.00,43750.00,EXP-0015,Expense Payment
+CB-00018,2025-05-13,Utilities - Electricity & water May-2025,0.00,92625.28,EXP-0016,Expense Payment
+CB-00019,2025-05-19,Digital Advertising - Online ads & marketplace promotions May-2025,0.00,265946.04,EXP-0017,Expense Payment
+CB-00020,2025-05-19,Payment to Jaipur Handloom House against BILL-2526-0001,0.00,1327618.00,PAY-0003,Vendor Payment
+CB-00021,2025-05-22,Recruitment - Recruitment agency & job portal fees May-2025,0.00,99243.90,EXP-0018,Expense Payment
+CB-00022,2025-05-23,Payment to SwiftRoute Logistics against BILL-2526-0003,0.00,143016.00,PAY-0004,Vendor Payment
+CB-00023,2025-05-23,Receipt from Kalpavriksh Hospitality against INV-2526-0001,784936.00,0.00,REC-0001,Customer Receipt
+CB-00024,2025-05-28,Receipt from Nilgiri Lane Franchise - Indore against INV-2526-0005,720980.00,0.00,REC-0002,Customer Receipt
+CB-00025,2025-05-30,Salaries & Wages - Salary payout May-2025,0.00,265025.00,EXP-0019,Expense Payment
+CB-00026,2025-05-30,Salaries & Wages - Salary payout May-2025,0.00,297132.00,EXP-0020,Expense Payment
+CB-00027,2025-05-30,Salaries & Wages - Salary payout May-2025,0.00,198749.00,EXP-0021,Expense Payment
+CB-00028,2025-05-30,Salaries & Wages - Salary payout May-2025,0.00,130579.00,EXP-0022,Expense Payment
+CB-00029,2025-05-30,Salaries & Wages - Salary payout May-2025,0.00,76203.00,EXP-0023,Expense Payment
+CB-00030,2025-05-31,Bank Charges - Bank charges May-2025,0.00,1703.92,EXP-0024,Expense Payment
+CB-00031,2025-06-02,Receipt from Nilgiri Lane Franchise - Indore against INV-2526-0006,496072.00,0.00,REC-0003,Customer Receipt
+CB-00032,2025-06-03,"Software Subscriptions - ERP, e-commerce platform & cloud subscriptions Jun-2025",0.00,115100.74,EXP-0025,Expense Payment
+CB-00033,2025-06-05,Rent - Warehouse & office rent Jun-2025,0.00,259600.00,EXP-0026,Expense Payment
+CB-00034,2025-06-09,Finance Cost - Loan Interest - Interest on working capital loan Jun-2025,0.00,43750.00,EXP-0027,Expense Payment
+CB-00035,2025-06-11,Utilities - Electricity & water Jun-2025,0.00,90154.36,EXP-0028,Expense Payment
+CB-00036,2025-06-12,Payment to Jaipur Handloom House against BILL-2526-0006,0.00,1023886.00,PAY-0005,Vendor Payment
+CB-00037,2025-06-16,Digital Advertising - Online ads & marketplace promotions Jun-2025,0.00,205841.56,EXP-0029,Expense Payment
+CB-00038,2025-06-16,Payment to Jaipur Handloom House against BILL-2526-0005,0.00,1083004.00,PAY-0006,Vendor Payment
+CB-00039,2025-06-19,Receipt from Nilgiri Lane Franchise - Pune against INV-2526-0008,586342.00,0.00,REC-0004,Customer Receipt
+CB-00040,2025-06-20,GST paid for May-2025 (GSTR-3B),0.00,41564.74,GSTPMT-202505,GST Payment
+CB-00041,2025-06-27,Receipt from ShopSetu Marketplace against INV-2526-0014,1206550.00,0.00,REC-0005,Customer Receipt
+CB-00042,2025-06-30,Salaries & Wages - Salary payout Jun-2025,0.00,259270.00,EXP-0030,Expense Payment
+CB-00043,2025-06-30,Salaries & Wages - Salary payout Jun-2025,0.00,295293.00,EXP-0031,Expense Payment
+CB-00044,2025-06-30,Salaries & Wages - Salary payout Jun-2025,0.00,202960.00,EXP-0032,Expense Payment
+CB-00045,2025-06-30,Bank Charges - Bank charges Jun-2025,0.00,1492.70,EXP-0033,Expense Payment
+CB-00046,2025-06-30,Salaries & Wages - Salary payout Jun-2025,0.00,131119.00,EXP-0034,Expense Payment
+CB-00047,2025-06-30,Salaries & Wages - Salary payout Jun-2025,0.00,74805.00,EXP-0035,Expense Payment
+CB-00048,2025-06-30,Payment to Pixel Mantra Creatives against BILL-2526-0010,0.00,169684.00,PAY-0007,Vendor Payment
+CB-00049,2025-06-30,Receipt from Rathore Trading House against INV-2526-0003,1247850.00,0.00,REC-0006,Customer Receipt
+CB-00050,2025-07-01,Receipt from Sundaram Wholesale Traders against INV-2526-0007,1862984.00,0.00,REC-0007,Customer Receipt
+CB-00051,2025-07-02,Receipt from Kaveri Agencies against INV-2526-0002,1052206.00,0.00,REC-0008,Customer Receipt
+CB-00052,2025-07-03,"Software Subscriptions - ERP, e-commerce platform & cloud subscriptions Jul-2025",0.00,115345.00,EXP-0036,Expense Payment
+CB-00053,2025-07-07,Rent - Warehouse & office rent Jul-2025,0.00,259600.00,EXP-0037,Expense Payment
+CB-00054,2025-07-07,Finance Cost - Loan Interest - Interest on working capital loan Jul-2025,0.00,43750.00,EXP-0038,Expense Payment
+CB-00055,2025-07-08,Payment to Delhi Electro Accessories against BILL-2526-0013,0.00,939634.00,PAY-0008,Vendor Payment
+CB-00056,2025-07-09,Payment to Surat Textile Mills Supply against BILL-2526-0007,0.00,546000.00,PAY-0009,Vendor Payment
+CB-00057,2025-07-10,Payment to Coimbatore Kitchenware Works against BILL-2526-0011,0.00,957452.00,PAY-0010,Vendor Payment
+CB-00058,2025-07-10,Receipt from Kalpavriksh Hospitality against INV-2526-0009,667054.00,0.00,REC-0009,Customer Receipt
+CB-00059,2025-07-14,Digital Advertising - Online ads & marketplace promotions Jul-2025,0.00,220675.34,EXP-0039,Expense Payment
+CB-00060,2025-07-14,Utilities - Electricity & water Jul-2025,0.00,91812.26,EXP-0040,Expense Payment
+CB-00061,2025-07-14,Payment to Surat Textile Mills Supply against BILL-2526-0008,0.00,942112.00,PAY-0011,Vendor Payment
+CB-00062,2025-07-14,Receipt from Sundaram Wholesale Traders against INV-2526-0010,875442.00,0.00,REC-0010,Customer Receipt
+CB-00063,2025-07-15,Travel & Conveyance - Sales team travel Q2,0.00,88479.30,EXP-0041,Expense Payment
+CB-00064,2025-07-18,Payment to Jaipur Handloom House against BILL-2526-0012,0.00,799096.00,PAY-0012,Vendor Payment
+CB-00065,2025-07-18,Payment to EcoWrap Packaging against BILL-2526-0015,0.00,71862.00,PAY-0013,Vendor Payment
+CB-00066,2025-07-21,GST paid for Jun-2025 (GSTR-3B),0.00,353726.64,GSTPMT-202506,GST Payment
+CB-00067,2025-07-25,Payment to SwiftRoute Logistics against BILL-2526-0016,0.00,119062.00,PAY-0014,Vendor Payment
+CB-00068,2025-07-28,Payment to CloudNine IT Services against BILL-2526-0019,0.00,84842.00,PAY-0015,Vendor Payment
+CB-00069,2025-07-28,Receipt from Tarang Events & Gifting against INV-2526-0004,535248.00,0.00,REC-0011,Customer Receipt
+CB-00070,2025-07-28,Receipt from Bazaarwala Digital against INV-2526-0017,1040000.00,0.00,REC-0012,Customer Receipt
+CB-00071,2025-07-31,Salaries & Wages - Salary payout Jul-2025,0.00,259149.00,EXP-0042,Expense Payment
+CB-00072,2025-07-31,Salaries & Wages - Salary payout Jul-2025,0.00,304161.00,EXP-0043,Expense Payment
+CB-00073,2025-07-31,Salaries & Wages - Salary payout Jul-2025,0.00,199820.00,EXP-0044,Expense Payment
+CB-00074,2025-07-31,Bank Charges - Bank charges Jul-2025,0.00,2435.52,EXP-0045,Expense Payment
+CB-00075,2025-07-31,Salaries & Wages - Salary payout Jul-2025,0.00,130531.00,EXP-0046,Expense Payment
+CB-00076,2025-07-31,Salaries & Wages - Salary payout Jul-2025,0.00,74254.00,EXP-0047,Expense Payment
+CB-00077,2025-08-04,"Software Subscriptions - ERP, e-commerce platform & cloud subscriptions Aug-2025",0.00,106922.16,EXP-0048,Expense Payment
+CB-00078,2025-08-04,Receipt from Mehta Distribution Co. against INV-2526-0013,874000.00,0.00,REC-0013,Customer Receipt
+CB-00079,2025-08-05,Rent - Warehouse & office rent Aug-2025,0.00,259600.00,EXP-0049,Expense Payment
+CB-00080,2025-08-07,Finance Cost - Loan Interest - Interest on working capital loan Aug-2025,0.00,43750.00,EXP-0050,Expense Payment
+CB-00081,2025-08-12,Digital Advertising - Online ads & marketplace promotions Aug-2025,0.00,249068.50,EXP-0051,Expense Payment
+CB-00082,2025-08-14,Utilities - Electricity & water Aug-2025,0.00,70844.84,EXP-0052,Expense Payment
+CB-00083,2025-08-14,Payment to Surat Textile Mills Supply against BILL-2526-0007,0.00,546090.00,PAY-0016,Vendor Payment
+CB-00084,2025-08-18,Payment to Konkan Cargo Movers against BILL-2526-0009,0.00,137352.00,PAY-0017,Vendor Payment
+CB-00085,2025-08-18,Payment to Moradabad Brass & Decor Works against BILL-2526-0014,0.00,1171386.00,PAY-0018,Vendor Payment
+CB-00086,2025-08-18,Receipt from Kaveri Agencies against INV-2526-0015,1111796.00,0.00,REC-0014,Customer Receipt
+CB-00087,2025-08-19,Receipt from Bazaarwala Digital against INV-2526-0017,693892.00,0.00,REC-0015,Customer Receipt
+CB-00088,2025-08-20,GST paid for Jul-2025 (GSTR-3B),0.00,390772.58,GSTPMT-202507,GST Payment
+CB-00089,2025-08-27,Receipt from Sundaram Wholesale Traders against INV-2526-0018,1848470.00,0.00,REC-0016,Customer Receipt
+CB-00090,2025-08-28,Receipt from Mehta Distribution Co. against INV-2526-0013,874642.00,0.00,REC-0017,Customer Receipt
+CB-00091,2025-08-29,Salaries & Wages - Salary payout Aug-2025,0.00,256717.00,EXP-0053,Expense Payment
+CB-00092,2025-08-29,Salaries & Wages - Salary payout Aug-2025,0.00,304546.00,EXP-0054,Expense Payment
+CB-00093,2025-08-29,Salaries & Wages - Salary payout Aug-2025,0.00,197753.00,EXP-0055,Expense Payment
+CB-00094,2025-08-29,Salaries & Wages - Salary payout Aug-2025,0.00,130517.00,EXP-0056,Expense Payment
+CB-00095,2025-08-29,Salaries & Wages - Salary payout Aug-2025,0.00,76231.00,EXP-0057,Expense Payment
+CB-00096,2025-08-31,Bank Charges - Bank charges Aug-2025,0.00,2824.92,EXP-0058,Expense Payment
+CB-00097,2025-09-01,Payment to Jaipur Handloom House against BILL-2526-0020,0.00,496000.00,PAY-0019,Vendor Payment
+CB-00098,2025-09-01,Receipt from KartKhazana Online against INV-2526-0024,2441656.00,0.00,REC-0018,Customer Receipt
+CB-00099,2025-09-02,Payment to SwiftRoute Logistics against BILL-2526-0023,0.00,174050.00,PAY-0020,Vendor Payment
+CB-00100,2025-09-03,"Software Subscriptions - ERP, e-commerce platform & cloud subscriptions Sep-2025",0.00,114448.20,EXP-0059,Expense Payment
+CB-00101,2025-09-03,Payment to Agra Footwear Traders against BILL-2526-0021,0.00,1168554.00,PAY-0021,Vendor Payment
+CB-00102,2025-09-03,Receipt from Nilgiri Lane Franchise - Pune against INV-2526-0022,993560.00,0.00,REC-0019,Customer Receipt
+CB-00103,2025-09-04,Receipt from Rathore Trading House against INV-2526-0012,1401368.00,0.00,REC-0020,Customer Receipt
+CB-00104,2025-09-05,Rent - Warehouse & office rent Sep-2025,0.00,259600.00,EXP-0060,Expense Payment
+CB-00105,2025-09-08,Finance Cost - Loan Interest - Interest on working capital loan Sep-2025,0.00,43750.00,EXP-0061,Expense Payment
+CB-00106,2025-09-08,Receipt from Kalpavriksh Hospitality against INV-2526-0019,1191682.00,0.00,REC-0021,Customer Receipt
+CB-00107,2025-09-09,Receipt from Nilgiri Lane Franchise - Pune against INV-2526-0021,946950.00,0.00,REC-0022,Customer Receipt
+CB-00108,2025-09-10,Utilities - Electricity & water Sep-2025,0.00,66301.84,EXP-0062,Expense Payment
+CB-00109,2025-09-12,Digital Advertising - Online ads & marketplace promotions Sep-2025,0.00,202115.12,EXP-0063,Expense Payment
+CB-00110,2025-09-15,Payment to Moradabad Brass & Decor Works against BILL-2526-0018,0.00,1195576.00,PAY-0022,Vendor Payment
+CB-00111,2025-09-15,Receipt from Nilgiri Lane Franchise - Jaipur against INV-2526-0025,1130086.00,0.00,REC-0023,Customer Receipt
+CB-00112,2025-09-16,Payment to PackRight Corrugators against BILL-2526-0025,0.00,96878.00,PAY-0023,Vendor Payment
+CB-00113,2025-09-16,Receipt from Nilgiri Lane Franchise - Indore against INV-2526-0026,700684.00,0.00,REC-0024,Customer Receipt
+CB-00114,2025-09-17,Payment to Jaipur Handloom House against BILL-2526-0022,0.00,1014210.00,PAY-0024,Vendor Payment
+CB-00115,2025-09-17,Receipt from Nilgiri Lane Franchise - Lucknow against INV-2526-0011,623748.00,0.00,REC-0025,Customer Receipt
+CB-00116,2025-09-18,Receipt from Kalpavriksh Hospitality against INV-2526-0020,414298.00,0.00,REC-0026,Customer Receipt
+CB-00117,2025-09-22,GST paid for Aug-2025 (GSTR-3B),0.00,191030.58,GSTPMT-202508,GST Payment
+CB-00118,2025-09-22,Payment to Last Mile Express Services against BILL-2526-0017,0.00,83544.00,PAY-0025,Vendor Payment
+CB-00119,2025-09-24,Professional Fees - Half-year review & GST compliance fees,0.00,160323.06,EXP-0064,Expense Payment
+CB-00120,2025-09-24,Payment to Jaipur Handloom House against BILL-2526-0020,0.00,496498.00,PAY-0026,Vendor Payment
+CB-00121,2025-09-25,Payment to Jaipur Handloom House against BILL-2526-0024,0.00,1340126.00,PAY-0027,Vendor Payment
+CB-00122,2025-09-30,Salaries & Wages - Salary payout Sep-2025,0.00,259467.00,EXP-0065,Expense Payment
+CB-00123,2025-09-30,Salaries & Wages - Salary payout Sep-2025,0.00,299385.00,EXP-0066,Expense Payment
+CB-00124,2025-09-30,Salaries & Wages - Salary payout Sep-2025,0.00,200971.00,EXP-0067,Expense Payment
+CB-00125,2025-09-30,Bank Charges - Bank charges Sep-2025,0.00,2803.68,EXP-0068,Expense Payment
+CB-00126,2025-09-30,Salaries & Wages - Salary payout Sep-2025,0.00,130458.00,EXP-0069,Expense Payment
+CB-00127,2025-09-30,Salaries & Wages - Salary payout Sep-2025,0.00,75926.00,EXP-0070,Expense Payment
+CB-00128,2025-10-01,Receipt from Rathore Trading House against INV-2526-0016,1615892.00,0.00,REC-0027,Customer Receipt
+CB-00129,2025-10-03,"Software Subscriptions - ERP, e-commerce platform & cloud subscriptions Oct-2025",0.00,110967.20,EXP-0071,Expense Payment
+CB-00130,2025-10-03,Receipt from Nilgiri Lane Franchise - Pune against INV-2526-0028,833080.00,0.00,REC-0028,Customer Receipt
+CB-00131,2025-10-06,Rent - Warehouse & office rent Oct-2025,0.00,259600.00,EXP-0072,Expense Payment
+CB-00132,2025-10-06,Receipt from Lakshmi Wholesale Mart against INV-2526-0027,1659552.00,0.00,REC-0029,Customer Receipt
+CB-00133,2025-10-07,Finance Cost - Loan Interest - Interest on working capital loan Oct-2025,0.00,43750.00,EXP-0073,Expense Payment
+CB-00134,2025-10-10,Utilities - Electricity & water Oct-2025,0.00,83658.46,EXP-0074,Expense Payment
+CB-00135,2025-10-13,Payment to Jaipur Handloom House against BILL-2526-0028,0.00,1342486.00,PAY-0028,Vendor Payment
+CB-00136,2025-10-17,Digital Advertising - Online ads & marketplace promotions Oct-2025,0.00,343521.60,EXP-0075,Expense Payment
+CB-00137,2025-10-20,Payment to Moradabad Brass & Decor Works against BILL-2526-0026,0.00,855028.00,PAY-0029,Vendor Payment
+CB-00138,2025-10-20,Receipt from Nilgiri Lane Franchise - Indore against INV-2526-0030,497252.00,0.00,REC-0030,Customer Receipt
+CB-00139,2025-10-22,Recruitment - Recruitment agency & job portal fees Oct-2025,0.00,55780.96,EXP-0076,Expense Payment
+CB-00140,2025-10-22,Receipt from Tarang Events & Gifting against INV-2526-0023,585280.00,0.00,REC-0031,Customer Receipt
+CB-00141,2025-10-24,Travel & Conveyance - Sales team travel Q3,0.00,104695.50,EXP-0077,Expense Payment
+CB-00142,2025-10-24,Payment to Moradabad Brass & Decor Works against BILL-2526-0027,0.00,1376352.00,PAY-0030,Vendor Payment
+CB-00143,2025-10-27,Receipt from Moksha Wellness Pvt. Ltd. against INV-2526-0032,826472.00,0.00,REC-0032,Customer Receipt
+CB-00144,2025-10-29,Payment to CloudNine IT Services against BILL-2526-0038,0.00,82954.00,PAY-0031,Vendor Payment
+CB-00145,2025-10-31,Salaries & Wages - Salary payout Oct-2025,0.00,282844.00,EXP-0078,Expense Payment
+CB-00146,2025-10-31,Salaries & Wages - Salary payout Oct-2025,0.00,318300.00,EXP-0079,Expense Payment
+CB-00147,2025-10-31,Salaries & Wages - Salary payout Oct-2025,0.00,219218.00,EXP-0080,Expense Payment
+CB-00148,2025-10-31,Bank Charges - Bank charges Oct-2025,0.00,1165.84,EXP-0081,Expense Payment
+CB-00149,2025-10-31,Salaries & Wages - Salary payout Oct-2025,0.00,142693.00,EXP-0082,Expense Payment
+CB-00150,2025-10-31,Salaries & Wages - Salary payout Oct-2025,0.00,80263.00,EXP-0083,Expense Payment
+CB-00151,2025-10-31,Receipt from Lakshmi Wholesale Mart against INV-2526-0033,1068962.00,0.00,REC-0033,Customer Receipt
+CB-00152,2025-11-03,"Software Subscriptions - ERP, e-commerce platform & cloud subscriptions Nov-2025",0.00,112216.82,EXP-0084,Expense Payment
+CB-00153,2025-11-03,Payment to Jaipur Handloom House against BILL-2526-0033,0.00,1242186.00,PAY-0032,Vendor Payment
+CB-00154,2025-11-05,Rent - Warehouse & office rent Nov-2025,0.00,259600.00,EXP-0085,Expense Payment
+CB-00155,2025-11-05,Receipt from Moksha Wellness Pvt. Ltd. against INV-2526-0034,499376.00,0.00,REC-0034,Customer Receipt
+CB-00156,2025-11-06,Payment to Last Mile Express Services against BILL-2526-0041,0.00,106200.00,PAY-0033,Vendor Payment
+CB-00157,2025-11-07,Finance Cost - Loan Interest - Interest on working capital loan Nov-2025,0.00,43750.00,EXP-0086,Expense Payment
+CB-00158,2025-11-10,Utilities - Electricity & water Nov-2025,0.00,90588.60,EXP-0087,Expense Payment
+CB-00159,2025-11-10,Payment to Ludhiana Knitwear Co. against BILL-2526-0032,0.00,857034.00,PAY-0034,Vendor Payment
+CB-00160,2025-11-11,Digital Advertising - Online ads & marketplace promotions Nov-2025,0.00,278818.66,EXP-0088,Expense Payment
+CB-00161,2025-11-11,Payment to Agra Footwear Traders against BILL-2526-0034,0.00,1040170.00,PAY-0035,Vendor Payment
+CB-00162,2025-11-12,Payment to Coimbatore Kitchenware Works against BILL-2526-0035,0.00,1153804.00,PAY-0036,Vendor Payment
+CB-00163,2025-11-12,Payment to SwiftRoute Logistics against BILL-2526-0039,0.00,164964.00,PAY-0037,Vendor Payment
+CB-00164,2025-11-14,Receipt from Vedanshi Corporate Services against INV-2526-0038,1466268.00,0.00,REC-0035,Customer Receipt
+CB-00165,2025-11-17,Payment to Coimbatore Kitchenware Works against BILL-2526-0036,0.00,1319358.00,PAY-0038,Vendor Payment
+CB-00166,2025-11-17,Payment to Brandwave Digital Agency against BILL-2526-0040,0.00,194582.00,PAY-0039,Vendor Payment
+CB-00167,2025-11-17,Receipt from Lakshmi Wholesale Mart against INV-2526-0036,1573058.00,0.00,REC-0036,Customer Receipt
+CB-00168,2025-11-19,Payment to Brandwave Digital Agency against BILL-2526-0030,0.00,201072.00,PAY-0040,Vendor Payment
+CB-00169,2025-11-20,GST paid for Oct-2025 (GSTR-3B),0.00,224294.54,GSTPMT-202510,GST Payment
+CB-00170,2025-11-24,Payment to Coimbatore Kitchenware Works against BILL-2526-0037,0.00,1354286.00,PAY-0041,Vendor Payment
+CB-00171,2025-11-24,Receipt from Rathore Trading House against INV-2526-0029,1761504.00,0.00,REC-0037,Customer Receipt
+CB-00172,2025-11-24,Receipt from Bazaarwala Digital against INV-2526-0044,973000.00,0.00,REC-0038,Customer Receipt
+CB-00173,2025-11-28,Salaries & Wages - Salary payout Nov-2025,0.00,277547.00,EXP-0089,Expense Payment
+CB-00174,2025-11-28,Salaries & Wages - Salary payout Nov-2025,0.00,318767.00,EXP-0090,Expense Payment
+CB-00175,2025-11-28,Salaries & Wages - Salary payout Nov-2025,0.00,216900.00,EXP-0091,Expense Payment
+CB-00176,2025-11-28,Salaries & Wages - Salary payout Nov-2025,0.00,141326.00,EXP-0092,Expense Payment
+CB-00177,2025-11-28,Salaries & Wages - Salary payout Nov-2025,0.00,79524.00,EXP-0093,Expense Payment
+CB-00178,2025-11-30,Bank Charges - Bank charges Nov-2025,0.00,2544.08,EXP-0094,Expense Payment
+CB-00179,2025-12-01,Receipt from Sundaram Wholesale Traders against INV-2526-0037,1079228.00,0.00,REC-0039,Customer Receipt
+CB-00180,2025-12-01,Receipt from Nilgiri Lane Franchise - Pune against INV-2526-0041,650888.00,0.00,REC-0040,Customer Receipt
+CB-00181,2025-12-03,"Software Subscriptions - ERP, e-commerce platform & cloud subscriptions Dec-2025",0.00,114625.20,EXP-0095,Expense Payment
+CB-00182,2025-12-04,Payment to Konkan Cargo Movers against BILL-2526-0029,0.00,125788.00,PAY-0042,Vendor Payment
+CB-00183,2025-12-05,Rent - Warehouse & office rent Dec-2025,0.00,259600.00,EXP-0096,Expense Payment
+CB-00184,2025-12-05,Receipt from Tarang Events & Gifting against INV-2526-0031,550352.00,0.00,REC-0041,Customer Receipt
+CB-00185,2025-12-08,Utilities - Electricity & water Dec-2025,0.00,83408.30,EXP-0097,Expense Payment
+CB-00186,2025-12-08,Finance Cost - Loan Interest - Interest on working capital loan Dec-2025,0.00,43750.00,EXP-0098,Expense Payment
+CB-00187,2025-12-08,Receipt from Lakshmi Wholesale Mart against INV-2526-0045,1701324.00,0.00,REC-0042,Customer Receipt
+CB-00188,2025-12-09,Payment to Jaipur Handloom House against BILL-2526-0042,0.00,1463672.00,PAY-0043,Vendor Payment
+CB-00189,2025-12-16,Receipt from Nilgiri Lane Franchise - Lucknow against INV-2526-0040,936094.00,0.00,REC-0043,Customer Receipt
+CB-00190,2025-12-17,Digital Advertising - Online ads & marketplace promotions Dec-2025,0.00,227473.32,EXP-0099,Expense Payment
+CB-00191,2025-12-22,GST paid for Nov-2025 (GSTR-3B),0.00,689055.84,GSTPMT-202511,GST Payment
+CB-00192,2025-12-23,Payment to PackRight Corrugators against BILL-2526-0043,0.00,117292.00,PAY-0044,Vendor Payment
+CB-00193,2025-12-23,Receipt from ShopSetu Marketplace against INV-2526-0049,2178044.00,0.00,REC-0044,Customer Receipt
+CB-00194,2025-12-29,Payment to Delhi Electro Accessories against BILL-2526-0031,0.00,1022234.00,PAY-0045,Vendor Payment
+CB-00195,2025-12-29,Payment to Coimbatore Kitchenware Works against BILL-2526-0047,0.00,1210680.00,PAY-0046,Vendor Payment
+CB-00196,2025-12-31,Salaries & Wages - Salary payout Dec-2025,0.00,279687.00,EXP-0100,Expense Payment
+CB-00197,2025-12-31,Salaries & Wages - Salary payout Dec-2025,0.00,322951.00,EXP-0101,Expense Payment
+CB-00198,2025-12-31,Salaries & Wages - Salary payout Dec-2025,0.00,211960.00,EXP-0102,Expense Payment
+CB-00199,2025-12-31,Bank Charges - Bank charges Dec-2025,0.00,2375.34,EXP-0103,Expense Payment
+CB-00200,2025-12-31,Salaries & Wages - Salary payout Dec-2025,0.00,141145.00,EXP-0104,Expense Payment
+CB-00201,2025-12-31,Salaries & Wages - Salary payout Dec-2025,0.00,81973.00,EXP-0105,Expense Payment
+CB-00202,2026-01-05,Rent - Warehouse & office rent Jan-2026,0.00,259600.00,EXP-0106,Expense Payment
+CB-00203,2026-01-05,"Software Subscriptions - ERP, e-commerce platform & cloud subscriptions Jan-2026",0.00,106185.84,EXP-0107,Expense Payment
+CB-00204,2026-01-05,Receipt from Vedanshi Corporate Services against INV-2526-0050,1045480.00,0.00,REC-0045,Customer Receipt
+CB-00205,2026-01-05,Receipt from Bazaarwala Digital against INV-2526-0051,1156000.00,0.00,REC-0046,Customer Receipt
+CB-00206,2026-01-07,Finance Cost - Loan Interest - Interest on working capital loan Jan-2026,0.00,43750.00,EXP-0108,Expense Payment
+CB-00207,2026-01-08,Payment to Surat Textile Mills Supply against BILL-2526-0046,0.00,530000.00,PAY-0047,Vendor Payment
+CB-00208,2026-01-09,Receipt from Bazaarwala Digital against INV-2526-0044,973646.00,0.00,REC-0047,Customer Receipt
+CB-00209,2026-01-12,Utilities - Electricity & water Jan-2026,0.00,90795.10,EXP-0109,Expense Payment
+CB-00210,2026-01-12,Store Expansion - Bengaluru store - site survey & design fees,0.00,212400.00,EXP-0110,Expense Payment
+CB-00211,2026-01-12,Payment to Coimbatore Kitchenware Works against BILL-2526-0048,0.00,1094804.00,PAY-0048,Vendor Payment
+CB-00212,2026-01-16,Receipt from Kaveri Agencies against INV-2526-0035,1138936.00,0.00,REC-0048,Customer Receipt
+CB-00213,2026-01-19,Digital Advertising - Online ads & marketplace promotions Jan-2026,0.00,228751.26,EXP-0111,Expense Payment
+CB-00214,2026-01-19,Travel & Conveyance - Sales team travel Q4,0.00,85244.25,EXP-0112,Expense Payment
+CB-00215,2026-01-19,Payment to Agra Footwear Traders against BILL-2526-0049,0.00,1381426.00,PAY-0049,Vendor Payment
+CB-00216,2026-01-19,Receipt from Kalpavriksh Hospitality against INV-2526-0048,632126.00,0.00,REC-0049,Customer Receipt
+CB-00217,2026-01-19,Receipt from Lakshmi Wholesale Mart against INV-2526-0053,1573530.00,0.00,REC-0050,Customer Receipt
+CB-00218,2026-01-20,GST paid for Dec-2025 (GSTR-3B),0.00,805029.84,GSTPMT-202512,GST Payment
+CB-00219,2026-01-20,Receipt from Vedanshi Corporate Services against INV-2526-0052,1292808.00,0.00,REC-0051,Customer Receipt
+CB-00220,2026-01-28,Store Expansion - Bengaluru store - lease deposit facilitation charges,0.00,112100.00,EXP-0113,Expense Payment
+CB-00221,2026-01-28,Payment to Konkan Cargo Movers against BILL-2526-0052,0.00,98412.00,PAY-0050,Vendor Payment
+CB-00222,2026-01-30,Salaries & Wages - Salary payout Jan-2026,0.00,279228.00,EXP-0114,Expense Payment
+CB-00223,2026-01-30,Salaries & Wages - Salary payout Jan-2026,0.00,319791.00,EXP-0115,Expense Payment
+CB-00224,2026-01-30,Salaries & Wages - Salary payout Jan-2026,0.00,220038.00,EXP-0116,Expense Payment
+CB-00225,2026-01-30,Salaries & Wages - Salary payout Jan-2026,0.00,141131.00,EXP-0117,Expense Payment
+CB-00226,2026-01-30,Salaries & Wages - Salary payout Jan-2026,0.00,80383.00,EXP-0118,Expense Payment
+CB-00227,2026-01-31,Bank Charges - Bank charges Jan-2026,0.00,1630.76,EXP-0119,Expense Payment
+CB-00228,2026-02-02,Receipt from Nilgiri Lane Franchise - Lucknow against INV-2526-0042,907774.00,0.00,REC-0052,Customer Receipt
+CB-00229,2026-02-03,"Software Subscriptions - ERP, e-commerce platform & cloud subscriptions Feb-2026",0.00,114278.28,EXP-0120,Expense Payment
+CB-00230,2026-02-04,Payment to Delhi Electro Accessories against BILL-2526-0054,0.00,1383078.00,PAY-0051,Vendor Payment
+CB-00231,2026-02-05,Rent - Warehouse & office rent Feb-2026,0.00,259600.00,EXP-0121,Expense Payment
+CB-00232,2026-02-06,Payment to EcoWrap Packaging against BILL-2526-0045,0.00,91804.00,PAY-0052,Vendor Payment
+CB-00233,2026-02-06,Payment to Moradabad Brass & Decor Works against BILL-2526-0051,0.00,617000.00,PAY-0053,Vendor Payment
+CB-00234,2026-02-09,Finance Cost - Loan Interest - Interest on working capital loan Feb-2026,0.00,43750.00,EXP-0122,Expense Payment
+CB-00235,2026-02-09,Store Expansion - Bengaluru store - interior fit-out (stage 1),0.00,495600.00,EXP-0123,Expense Payment
+CB-00236,2026-02-09,Payment to SwiftRoute Logistics against BILL-2526-0057,0.00,160008.00,PAY-0054,Vendor Payment
+CB-00237,2026-02-09,Receipt from Tarang Events & Gifting against INV-2526-0046,972792.00,0.00,REC-0053,Customer Receipt
+CB-00238,2026-02-09,Receipt from Sundaram Wholesale Traders against INV-2526-0054,1719024.00,0.00,REC-0054,Customer Receipt
+CB-00239,2026-02-10,Digital Advertising - Online ads & marketplace promotions Feb-2026,0.00,183041.60,EXP-0124,Expense Payment
+CB-00240,2026-02-13,Utilities - Electricity & water Feb-2026,0.00,76867.56,EXP-0125,Expense Payment
+CB-00241,2026-02-17,Payment to Agra Footwear Traders against BILL-2526-0053,0.00,1464144.00,PAY-0055,Vendor Payment
+CB-00242,2026-02-19,Receipt from Kalpavriksh Hospitality against INV-2526-0056,503034.00,0.00,REC-0055,Customer Receipt
+CB-00243,2026-02-23,Receipt from Nilgiri Lane Franchise - Pune against INV-2526-0057,693368.00,0.00,REC-0056,Customer Receipt
+CB-00244,2026-02-24,Store Expansion - Bengaluru store - signage & fixtures,0.00,188800.00,EXP-0126,Expense Payment
+CB-00245,2026-02-24,Receipt from Tarang Events & Gifting against INV-2526-0043,761808.00,0.00,REC-0057,Customer Receipt
+CB-00246,2026-02-25,Receipt from ShopSetu Marketplace against INV-2526-0060,1760442.00,0.00,REC-0058,Customer Receipt
+CB-00247,2026-02-26,Payment to CloudNine IT Services against BILL-2526-0056,0.00,83544.00,PAY-0056,Vendor Payment
+CB-00248,2026-02-26,Receipt from Nilgiri Lane Franchise - Kochi against INV-2526-0058,920046.00,0.00,REC-0059,Customer Receipt
+CB-00249,2026-02-27,Salaries & Wages - Salary payout Feb-2026,0.00,280111.00,EXP-0127,Expense Payment
+CB-00250,2026-02-27,Salaries & Wages - Salary payout Feb-2026,0.00,325990.00,EXP-0128,Expense Payment
+CB-00251,2026-02-27,Salaries & Wages - Salary payout Feb-2026,0.00,220059.00,EXP-0129,Expense Payment
+CB-00252,2026-02-27,Salaries & Wages - Salary payout Feb-2026,0.00,139660.00,EXP-0130,Expense Payment
+CB-00253,2026-02-27,Salaries & Wages - Salary payout Feb-2026,0.00,80798.00,EXP-0131,Expense Payment
+CB-00254,2026-02-27,Payment to Last Mile Express Services against BILL-2526-0061,0.00,81892.00,PAY-0057,Vendor Payment
+CB-00255,2026-02-28,Bank Charges - Bank charges Feb-2026,0.00,1026.60,EXP-0132,Expense Payment
+CB-00256,2026-03-02,Payment to Coimbatore Kitchenware Works against BILL-2526-0050,0.00,1057516.00,PAY-0058,Vendor Payment
+CB-00257,2026-03-02,Receipt from Nilgiri Lane Franchise - Indore against INV-2526-0059,965712.00,0.00,REC-0060,Customer Receipt
+CB-00258,2026-03-03,"Software Subscriptions - ERP, e-commerce platform & cloud subscriptions Mar-2026",0.00,104696.68,EXP-0133,Expense Payment
+CB-00259,2026-03-05,Rent - Warehouse & office rent Mar-2026,0.00,259600.00,EXP-0134,Expense Payment
+CB-00260,2026-03-05,Receipt from Vedanshi Corporate Services against INV-2526-0063,50000.00,0.00,REC-0061,Customer Receipt
+CB-00261,2026-03-09,Finance Cost - Loan Interest - Interest on working capital loan Mar-2026,0.00,43750.00,EXP-0135,Expense Payment
+CB-00262,2026-03-09,Receipt from Bazaarwala Digital against INV-2526-0064,824000.00,0.00,REC-0062,Customer Receipt
+CB-00263,2026-03-10,Payment to EcoWrap Packaging against BILL-2526-0062,0.00,20000.00,PAY-0059,Vendor Payment
+CB-00264,2026-03-11,Store Expansion - Bengaluru store - interior fit-out (stage 2),0.00,448400.00,EXP-0136,Expense Payment
+CB-00265,2026-03-12,Utilities - Electricity & water Mar-2026,0.00,88560.18,EXP-0137,Expense Payment
+CB-00266,2026-03-18,Payment to Delhi Electro Accessories against BILL-2526-0060,0.00,987896.00,PAY-0060,Vendor Payment
+CB-00267,2026-03-19,Digital Advertising - Online ads & marketplace promotions Mar-2026,0.00,206242.58,EXP-0138,Expense Payment
+CB-00268,2026-03-20,GST paid for Feb-2026 (GSTR-3B),0.00,129910.02,GSTPMT-202602,GST Payment
+CB-00269,2026-03-23,Professional Fees - Statutory audit & tax advisory fees,0.00,149215.72,EXP-0139,Expense Payment
+CB-00270,2026-03-23,Store Expansion - Bengaluru store - launch event & local promotion,0.00,165200.00,EXP-0140,Expense Payment
+CB-00271,2026-03-23,Payment to Delhi Electro Accessories against BILL-2526-0063,0.00,1407150.00,PAY-0061,Vendor Payment
+CB-00272,2026-03-24,Receipt from Tarang Events & Gifting against INV-2526-0061,981170.00,0.00,REC-0063,Customer Receipt
+CB-00273,2026-03-26,Recruitment - Recruitment agency & job portal fees Mar-2026,0.00,104229.40,EXP-0141,Expense Payment
+CB-00274,2026-03-27,Payment to PackRight Corrugators against BILL-2526-0055,0.00,121894.00,PAY-0062,Vendor Payment
+CB-00275,2026-03-30,Payment to Jaipur Handloom House against BILL-2526-0059,0.00,1221064.00,PAY-0063,Vendor Payment
+CB-00276,2026-03-30,Receipt from Sundaram Wholesale Traders against INV-2526-0062,1619432.00,0.00,REC-0064,Customer Receipt
+CB-00277,2026-03-30,Receipt from Nilgiri Lane Franchise - Pune against INV-2526-0066,1235224.00,0.00,REC-0065,Customer Receipt
+CB-00278,2026-03-31,Salaries & Wages - Salary payout Mar-2026,0.00,280878.00,EXP-0142,Expense Payment
+CB-00279,2026-03-31,Salaries & Wages - Salary payout Mar-2026,0.00,317601.00,EXP-0143,Expense Payment
+CB-00280,2026-03-31,Salaries & Wages - Salary payout Mar-2026,0.00,219877.00,EXP-0144,Expense Payment
+CB-00281,2026-03-31,Salaries & Wages - Salary payout Mar-2026,0.00,139555.00,EXP-0145,Expense Payment
+CB-00282,2026-03-31,Salaries & Wages - Salary payout Mar-2026,0.00,81644.00,EXP-0146,Expense Payment
+CB-00283,2026-03-31,Receipt from Nilgiri Lane Franchise - Indore against INV-2526-0067,795792.00,0.00,REC-0066,Customer Receipt

@@ -1,0 +1,15 @@
+Ratio,Unit,FY2024,FY2025,FY2026,Definition
+Revenue growth,%,n.a.,0.060649,0.09608,Revenue from operations / prior year − 1
+EBIT margin (before exceptional item),%,0.206592,0.211203,0.209225,(Profit before exceptional item and tax + finance cost − other income) / revenue
+Net profit margin,%,0.170808,0.16412,0.164982,Profit for the year / revenue
+Effective tax rate,%,0.270646,0.288715,0.263058,(Current tax + deferred tax) / profit before tax
+Employee cost % of revenue,%,0.537646,0.527333,0.532292,Employee benefit expenses / revenue
+Sub-contractor cost % of revenue,%,0.079599,0.079373,0.08632,Cost of technical sub-contractors / revenue
+Return on equity (ROE),%,n.a.,0.290463,0.312079,Profit attributable to owners / average equity attributable to owners (opening + closing) / 2
+Current ratio,x,2.305305,2.266021,1.977925,Total current assets / total current liabilities
+DSO (year-end trade receivables),days,71.715006,69.775262,71.986622,Trade receivables / revenue × 365 (excludes unbilled revenue)
+Cash conversion (CFO / profit),x,0.960454,1.334355,1.153084,Net cash from operating activities / profit for the year
+Free cash flow,INR crore,20985.0,31102.0,28435.0,CFO − capex (net) − lease payments (capex and lease payments are negative in the cash flow)
+Capex % of revenue,%,0.014323,0.013725,0.015264,Capex (net of sale proceeds) / revenue
+Dividend payout (cash paid),%,0.560058,0.759443,0.633594,Dividends paid in the year (cash flow) / profit attributable to owners. Cash paid in a year includes the previous year's final dividend.
+Total cash returned to shareholders % of profit,%,0.560058,0.759443,1.246977,(Dividends paid + buyback) / profit attributable to owners

@@ -1,0 +1,17 @@
+### RELNAMES
+[f]	[t]
+Sales.CustomerID	Customer.CustomerID
+Sales.InvoiceDate	DimDate.Date
+Receipts.InvoiceID	Sales.InvoiceID
+Bills.VendorID	Vendor.VendorID
+Bills.DepartmentID	Department.DepartmentID
+Bills.BillDate	DimDate.Date
+Payments.BillID	Bills.BillID
+Expenses.DepartmentID	Department.DepartmentID
+Expenses.Date	DimDate.Date
+Budget.DepartmentID	Department.DepartmentID
+Budget.Month	DimDate.Date
+Cashbook.Date	DimDate.Date
+Bank_Statement.Date	DimDate.Date
+PnL_Entries.Date	DimDate.Date
+PnL_Entries.DepartmentID	Department.DepartmentID

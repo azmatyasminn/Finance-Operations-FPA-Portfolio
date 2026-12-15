@@ -1,0 +1,2 @@
+# Store every file byte-for-byte (keeps SHA-256 checks on CSVs and PDFs valid)
+* -text

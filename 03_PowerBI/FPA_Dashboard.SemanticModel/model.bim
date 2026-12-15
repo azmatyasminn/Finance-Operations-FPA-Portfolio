@@ -1,0 +1,2023 @@
+{
+  "compatibilityLevel": 1606,
+  "model": {
+    "annotations": [
+      {
+        "name": "__PBI_TimeIntelligenceEnabled",
+        "value": "0"
+      },
+      {
+        "name": "PBI_QueryOrder",
+        "value": "[\"SourceFolder\", \"Customer\", \"Vendor\", \"Department\", \"Opening_Balances\", \"Sales\", \"DQ_Duplicate_Invoices\", \"Receipts\", \"Bills\", \"Payments\", \"Expenses\", \"Bank_Statement\", \"Cashbook\", \"Budget\", \"DimDate\", \"Settings\", \"PnL_Entries\", \"_Measures\"]"
+      },
+      {
+        "name": "PBI_ProTooling",
+        "value": "[\"DevMode\"]"
+      }
+    ],
+    "culture": "en-IN",
+    "defaultPowerBIDataSourceVersion": "powerBI_V3",
+    "discourageImplicitMeasures": true,
+    "expressions": [
+      {
+        "name": "SourceFolder",
+        "description": "Folder containing the project CSVs (01_Source_Data). Change it if the project is moved.",
+        "expression": "\"C:\\\\Users\\\\555\\\\Finance-Project\\\\01_Source_Data\\\\\" meta [IsParameterQuery=true, Type=\"Text\", IsParameterQueryRequired=true]",
+        "kind": "m",
+        "lineageTag": "d2bec815-3da2-4aa1-8e1f-5d37e34f0f01"
+      }
+    ],
+    "relationships": [
+      {
+        "name": "e20602ad-6ecd-5877-bbdc-bd93814104cc",
+        "fromColumn": "CustomerID",
+        "fromTable": "Sales",
+        "toColumn": "CustomerID",
+        "toTable": "Customer"
+      },
+      {
+        "name": "b49ede80-f9f3-5a5b-9c80-278e789314dd",
+        "fromColumn": "InvoiceDate",
+        "fromTable": "Sales",
+        "toColumn": "Date",
+        "toTable": "DimDate"
+      },
+      {
+        "name": "92530d5a-db8e-5f49-89da-699dd1feed67",
+        "fromColumn": "InvoiceID",
+        "fromTable": "Receipts",
+        "toColumn": "InvoiceID",
+        "toTable": "Sales"
+      },
+      {
+        "name": "30747203-53ef-5766-abb2-069bbc0e726c",
+        "fromColumn": "VendorID",
+        "fromTable": "Bills",
+        "toColumn": "VendorID",
+        "toTable": "Vendor"
+      },
+      {
+        "name": "5ccf6c77-29cd-5b98-91bf-681a9c4d01b8",
+        "fromColumn": "DepartmentID",
+        "fromTable": "Bills",
+        "toColumn": "DepartmentID",
+        "toTable": "Department"
+      },
+      {
+        "name": "a8714abe-76d7-5053-a0f4-7f4afbd85638",
+        "fromColumn": "BillDate",
+        "fromTable": "Bills",
+        "toColumn": "Date",
+        "toTable": "DimDate"
+      },
+      {
+        "name": "088d1feb-f2bd-59dc-a603-bb4c38255c8a",
+        "fromColumn": "BillID",
+        "fromTable": "Payments",
+        "toColumn": "BillID",
+        "toTable": "Bills"
+      },
+      {
+        "name": "68f6f2ab-9dc4-57ad-a9f7-b6f8a6bbbed9",
+        "fromColumn": "DepartmentID",
+        "fromTable": "Expenses",
+        "toColumn": "DepartmentID",
+        "toTable": "Department"
+      },
+      {
+        "name": "9d819380-7b47-59d4-90b3-96a84d97c430",
+        "fromColumn": "Date",
+        "fromTable": "Expenses",
+        "toColumn": "Date",
+        "toTable": "DimDate"
+      },
+      {
+        "name": "da1cc33c-4818-5075-b7df-347909004cd6",
+        "fromColumn": "DepartmentID",
+        "fromTable": "Budget",
+        "toColumn": "DepartmentID",
+        "toTable": "Department"
+      },
+      {
+        "name": "b647391c-31a3-52ea-a70c-104318a9c02e",
+        "fromColumn": "Month",
+        "fromTable": "Budget",
+        "toColumn": "Date",
+        "toTable": "DimDate"
+      },
+      {
+        "name": "5002b1a2-3bad-54af-9e6d-5330b84366e8",
+        "fromColumn": "Date",
+        "fromTable": "Cashbook",
+        "toColumn": "Date",
+        "toTable": "DimDate"
+      },
+      {
+        "name": "5a56f863-201a-547b-ab9d-8713fcbd8635",
+        "fromColumn": "Date",
+        "fromTable": "Bank_Statement",
+        "toColumn": "Date",
+        "toTable": "DimDate"
+      },
+      {
+        "name": "b1bb9ed8-bbdc-52e5-82bf-8a210ed15b99",
+        "fromColumn": "Date",
+        "fromTable": "PnL_Entries",
+        "toColumn": "Date",
+        "toTable": "DimDate"
+      },
+      {
+        "name": "53df0851-4e45-5b80-b5c1-f84d9a28e61e",
+        "fromColumn": "DepartmentID",
+        "fromTable": "PnL_Entries",
+        "toColumn": "DepartmentID",
+        "toTable": "Department"
+      }
+    ],
+    "tables": [
+      {
+        "name": "Customer",
+        "columns": [
+          {
+            "name": "CustomerID",
+            "dataType": "string",
+            "lineageTag": "78547606-3e85-488c-9ece-5f61b3057879",
+            "sourceColumn": "CustomerID",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "CustomerName",
+            "dataType": "string",
+            "lineageTag": "e76e3c24-8d29-42a8-85a8-176c77da6181",
+            "sourceColumn": "CustomerName",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Segment",
+            "dataType": "string",
+            "lineageTag": "8bf76cdb-0d29-4a50-a741-cc4b3f189c04",
+            "sourceColumn": "Segment",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "CreditTerms",
+            "dataType": "int64",
+            "formatString": "0",
+            "lineageTag": "cb5a94be-dadf-4b8c-b6c3-07b922c91abf",
+            "sourceColumn": "CreditTerms",
+            "summarizeBy": "none"
+          }
+        ],
+        "lineageTag": "e56cd749-084f-4c18-8031-e42455558509",
+        "partitions": [
+          {
+            "name": "Customer",
+            "mode": "import",
+            "source": {
+              "expression": [
+                "let",
+                "    Source = Csv.Document(File.Contents(SourceFolder & \"Customer_Master.csv\"), [Delimiter=\",\", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),",
+                "    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),",
+                "    Typed = Table.TransformColumnTypes(Promoted, {{\"CustomerID\", type text}, {\"CustomerName\", type text}, {\"Segment\", type text}, {\"CreditTerms\", Int64.Type}}, \"en-US\")",
+                "in",
+                "    Typed"
+              ],
+              "type": "m"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Vendor",
+        "columns": [
+          {
+            "name": "VendorID",
+            "dataType": "string",
+            "lineageTag": "6024af38-474a-4eed-ad6c-c79a2453a6c3",
+            "sourceColumn": "VendorID",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "VendorName",
+            "dataType": "string",
+            "lineageTag": "24d485b3-f34f-4d7c-8651-3e3ca27488d1",
+            "sourceColumn": "VendorName",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Category",
+            "dataType": "string",
+            "lineageTag": "c673ca04-d733-409c-9713-e51206dab933",
+            "sourceColumn": "Category",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "PaymentTerms",
+            "dataType": "int64",
+            "formatString": "0",
+            "lineageTag": "cea30275-be11-402f-851b-18910bc28e7a",
+            "sourceColumn": "PaymentTerms",
+            "summarizeBy": "none"
+          }
+        ],
+        "lineageTag": "08908a31-28b2-44cd-8b22-38ba8a3348b2",
+        "partitions": [
+          {
+            "name": "Vendor",
+            "mode": "import",
+            "source": {
+              "expression": [
+                "let",
+                "    Source = Csv.Document(File.Contents(SourceFolder & \"Vendor_Master.csv\"), [Delimiter=\",\", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),",
+                "    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),",
+                "    Typed = Table.TransformColumnTypes(Promoted, {{\"VendorID\", type text}, {\"VendorName\", type text}, {\"Category\", type text}, {\"PaymentTerms\", Int64.Type}}, \"en-US\")",
+                "in",
+                "    Typed"
+              ],
+              "type": "m"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Department",
+        "columns": [
+          {
+            "name": "DepartmentID",
+            "dataType": "string",
+            "lineageTag": "e3b3c670-6321-439d-9c7a-a3ca363c8574",
+            "sourceColumn": "DepartmentID",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "DepartmentName",
+            "dataType": "string",
+            "lineageTag": "46369663-4398-4e87-b18b-16b987df219a",
+            "sourceColumn": "DepartmentName",
+            "summarizeBy": "none"
+          }
+        ],
+        "lineageTag": "8d0ed9fc-eef0-4e6c-ae2b-f87dff9fc6d4",
+        "partitions": [
+          {
+            "name": "Department",
+            "mode": "import",
+            "source": {
+              "expression": [
+                "let",
+                "    Source = Csv.Document(File.Contents(SourceFolder & \"Department_Master.csv\"), [Delimiter=\",\", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),",
+                "    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),",
+                "    Typed = Table.TransformColumnTypes(Promoted, {{\"DepartmentID\", type text}, {\"DepartmentName\", type text}}, \"en-US\")",
+                "in",
+                "    Typed"
+              ],
+              "type": "m"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Opening_Balances",
+        "columns": [
+          {
+            "name": "AsOfDate",
+            "dataType": "dateTime",
+            "formatString": "dd-mmm-yyyy",
+            "lineageTag": "d96ac60c-baf0-4957-a164-4f91c43a70c1",
+            "sourceColumn": "AsOfDate",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Account",
+            "dataType": "string",
+            "lineageTag": "dc100c2e-3645-4f91-b30a-58bce57fa687",
+            "sourceColumn": "Account",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "OpeningAmount",
+            "dataType": "double",
+            "formatString": "#,0.00",
+            "lineageTag": "d1d679d7-0ed9-4bde-a39c-625c4b310fc1",
+            "sourceColumn": "OpeningAmount",
+            "summarizeBy": "none"
+          }
+        ],
+        "isHidden": true,
+        "lineageTag": "fa7b4387-fbbb-4a2a-836a-5fee839444c1",
+        "partitions": [
+          {
+            "name": "Opening_Balances",
+            "mode": "import",
+            "source": {
+              "expression": [
+                "let",
+                "    Source = Csv.Document(File.Contents(SourceFolder & \"Opening_Balances.csv\"), [Delimiter=\",\", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),",
+                "    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),",
+                "    Typed = Table.TransformColumnTypes(Promoted, {{\"AsOfDate\", type date}, {\"Account\", type text}, {\"OpeningAmount\", type number}}, \"en-US\")",
+                "in",
+                "    Typed"
+              ],
+              "type": "m"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Sales",
+        "columns": [
+          {
+            "name": "InvoiceID",
+            "dataType": "string",
+            "lineageTag": "a9da684f-2b35-4ada-a7ad-6679a9b7634d",
+            "sourceColumn": "InvoiceID",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "CustomerID",
+            "dataType": "string",
+            "lineageTag": "b6ae1d7d-a884-4198-ac1b-32804fecb63e",
+            "sourceColumn": "CustomerID",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "InvoiceDate",
+            "dataType": "dateTime",
+            "formatString": "dd-mmm-yyyy",
+            "lineageTag": "d0cc70b1-87bf-40ad-8f6a-a5bd72ccbd98",
+            "sourceColumn": "InvoiceDate",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "DueDate",
+            "dataType": "dateTime",
+            "formatString": "dd-mmm-yyyy",
+            "lineageTag": "974c0d82-7e29-4d7f-9281-0c08ea85a1ad",
+            "sourceColumn": "DueDate",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "NetAmount",
+            "dataType": "double",
+            "formatString": "#,0.00",
+            "lineageTag": "2447faf9-23ca-45ae-87bb-f7f693ef1eb7",
+            "sourceColumn": "NetAmount",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Tax",
+            "dataType": "double",
+            "formatString": "#,0.00",
+            "lineageTag": "748f043e-9926-49a4-a0f8-a2ae30483fab",
+            "sourceColumn": "Tax",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Total",
+            "dataType": "double",
+            "formatString": "#,0.00",
+            "lineageTag": "17c1191c-34ba-40a2-bbda-e3fb2789b3ed",
+            "sourceColumn": "Total",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Received",
+            "dataType": "double",
+            "expression": "SUMX ( RELATEDTABLE ( Receipts ), Receipts[Amount] ) + 0",
+            "formatString": "#,0.00",
+            "lineageTag": "a4a016c6-57fd-43f7-a8fe-8fd1242641f8",
+            "summarizeBy": "none",
+            "type": "calculated"
+          },
+          {
+            "name": "Outstanding",
+            "dataType": "double",
+            "expression": "ROUND ( Sales[Total] - Sales[Received], 2 )",
+            "formatString": "#,0.00",
+            "lineageTag": "9fe07bcb-aa64-4749-91ad-04af29a36ca1",
+            "summarizeBy": "none",
+            "type": "calculated"
+          },
+          {
+            "name": "OverdueDays",
+            "dataType": "int64",
+            "expression": "VAR rd = MAX ( Settings[ReportDate] ) RETURN IF ( Sales[Outstanding] > 0 && Sales[DueDate] < rd, DATEDIFF ( Sales[DueDate], rd, DAY ), 0 )",
+            "formatString": "0",
+            "lineageTag": "d738986a-1c9f-40b4-ab1a-d64de7756863",
+            "summarizeBy": "none",
+            "type": "calculated"
+          },
+          {
+            "name": "AgeingBucket",
+            "dataType": "string",
+            "expression": "VAR d = Sales[OverdueDays] RETURN SWITCH ( TRUE (), Sales[Outstanding] <= 0, \"Settled\", d = 0, \"Not due\", d <= 30, \"1-30\", d <= 60, \"31-60\", d <= 90, \"61-90\", \"90+\" )",
+            "lineageTag": "b706fb14-0349-4fef-b048-a13a19b14f55",
+            "sortByColumn": "BucketOrder",
+            "summarizeBy": "none",
+            "type": "calculated"
+          },
+          {
+            "name": "BucketOrder",
+            "dataType": "int64",
+            "expression": "VAR d = Sales[OverdueDays] RETURN SWITCH ( TRUE (), Sales[Outstanding] <= 0, 6, d = 0, 1, d <= 30, 2, d <= 60, 3, d <= 90, 4, 5 )",
+            "formatString": "0",
+            "isHidden": true,
+            "lineageTag": "c44581f3-f9a0-430b-9ad9-6b719173d763",
+            "summarizeBy": "none",
+            "type": "calculated"
+          },
+          {
+            "name": "Status",
+            "dataType": "string",
+            "expression": "IF ( Sales[Outstanding] <= 0, \"Paid\", IF ( Sales[Received] = 0, \"Unpaid\", \"Partially paid\" ) )",
+            "lineageTag": "a3e92d84-1600-459d-b3e3-260b37965ad5",
+            "summarizeBy": "none",
+            "type": "calculated"
+          }
+        ],
+        "lineageTag": "9e8949ef-ef1c-47ad-90d1-236fb0eb2601",
+        "partitions": [
+          {
+            "name": "Sales",
+            "mode": "import",
+            "source": {
+              "expression": [
+                "let",
+                "    Source = Csv.Document(File.Contents(SourceFolder & \"Sales_Invoices.csv\"), [Delimiter=\",\", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),",
+                "    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),",
+                "    Typed = Table.TransformColumnTypes(Promoted, {{\"InvoiceID\", type text}, {\"CustomerID\", type text}, {\"InvoiceDate\", type date}, {\"DueDate\", type date}, {\"NetAmount\", type number}, {\"Tax\", type number}, {\"Total\", type number}}, \"en-US\"),",
+                "    Deduplicated = Table.Distinct(Typed, {\"InvoiceID\"})",
+                "in",
+                "    Deduplicated"
+              ],
+              "type": "m"
+            }
+          }
+        ]
+      },
+      {
+        "name": "DQ_Duplicate_Invoices",
+        "columns": [
+          {
+            "name": "InvoiceID",
+            "dataType": "string",
+            "lineageTag": "638fdbbb-7f25-460d-a991-443c114d153a",
+            "sourceColumn": "InvoiceID",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "CustomerID",
+            "dataType": "string",
+            "lineageTag": "7162d885-1572-4daa-b8e2-e71f92cab086",
+            "sourceColumn": "CustomerID",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "InvoiceDate",
+            "dataType": "dateTime",
+            "formatString": "dd-mmm-yyyy",
+            "lineageTag": "4e4a6f14-152b-443c-b73e-b61810011de7",
+            "sourceColumn": "InvoiceDate",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Total",
+            "dataType": "double",
+            "formatString": "#,0.00",
+            "lineageTag": "41e7e680-3227-4805-bd2d-c804ea71eaa4",
+            "sourceColumn": "Total",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Rows",
+            "dataType": "int64",
+            "formatString": "0",
+            "lineageTag": "9d9ead18-6bd4-4e81-ad48-dcc6006679c7",
+            "sourceColumn": "Rows",
+            "summarizeBy": "none"
+          }
+        ],
+        "lineageTag": "b1e36505-3982-4c88-bb7b-275ffb4fe7a5",
+        "partitions": [
+          {
+            "name": "DQ_Duplicate_Invoices",
+            "mode": "import",
+            "source": {
+              "expression": [
+                "let",
+                "    Source = Csv.Document(File.Contents(SourceFolder & \"Sales_Invoices.csv\"), [Delimiter=\",\", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),",
+                "    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),",
+                "    Typed = Table.TransformColumnTypes(Promoted, {{\"InvoiceID\", type text}, {\"CustomerID\", type text}, {\"InvoiceDate\", type date}, {\"Total\", type number}}, \"en-US\"),",
+                "    Grouped = Table.Group(Typed, {\"InvoiceID\"}, {{\"Rows\", each Table.RowCount(_), Int64.Type}, {\"CustomerID\", each List.First([CustomerID]), type text}, {\"InvoiceDate\", each List.First([InvoiceDate]), type date}, {\"Total\", each List.First([Total]), type number}}),",
+                "    Dups = Table.SelectRows(Grouped, each [Rows] > 1),",
+                "    Result = Table.SelectColumns(Dups, {\"InvoiceID\", \"CustomerID\", \"InvoiceDate\", \"Total\", \"Rows\"})",
+                "in",
+                "    Result"
+              ],
+              "type": "m"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Receipts",
+        "columns": [
+          {
+            "name": "ReceiptID",
+            "dataType": "string",
+            "lineageTag": "6b8317b2-67d5-4201-ab11-f05ef87eb054",
+            "sourceColumn": "ReceiptID",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "CustomerID",
+            "dataType": "string",
+            "lineageTag": "dfd0ada5-67b6-4549-8b49-3d801d10ed21",
+            "sourceColumn": "CustomerID",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "InvoiceID",
+            "dataType": "string",
+            "lineageTag": "4594fda0-b995-4803-bc1a-05b127634527",
+            "sourceColumn": "InvoiceID",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "ReceiptDate",
+            "dataType": "dateTime",
+            "formatString": "dd-mmm-yyyy",
+            "lineageTag": "50ad3a86-d1f9-419c-9b02-7e00f50b13e6",
+            "sourceColumn": "ReceiptDate",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Amount",
+            "dataType": "double",
+            "formatString": "#,0.00",
+            "lineageTag": "cd34c5c6-bfca-48dc-8712-e5b0798dc937",
+            "sourceColumn": "Amount",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Mode",
+            "dataType": "string",
+            "lineageTag": "5c89a7e5-c26d-48c1-b103-77a3fe2b872d",
+            "sourceColumn": "Mode",
+            "summarizeBy": "none"
+          }
+        ],
+        "lineageTag": "81e4085e-a760-425f-a738-7f357d2eaf7a",
+        "partitions": [
+          {
+            "name": "Receipts",
+            "mode": "import",
+            "source": {
+              "expression": [
+                "let",
+                "    Source = Csv.Document(File.Contents(SourceFolder & \"Customer_Receipts.csv\"), [Delimiter=\",\", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),",
+                "    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),",
+                "    Typed = Table.TransformColumnTypes(Promoted, {{\"ReceiptID\", type text}, {\"CustomerID\", type text}, {\"InvoiceID\", type text}, {\"ReceiptDate\", type date}, {\"Amount\", type number}, {\"Mode\", type text}}, \"en-US\")",
+                "in",
+                "    Typed"
+              ],
+              "type": "m"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Bills",
+        "columns": [
+          {
+            "name": "BillID",
+            "dataType": "string",
+            "lineageTag": "ee5ab363-c2a0-40be-85cd-e1cc3b4bda55",
+            "sourceColumn": "BillID",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "VendorID",
+            "dataType": "string",
+            "lineageTag": "f4b4172d-cf5e-4b40-9075-7e1e20a79007",
+            "sourceColumn": "VendorID",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "BillDate",
+            "dataType": "dateTime",
+            "formatString": "dd-mmm-yyyy",
+            "lineageTag": "55557922-7e26-477a-8b62-7f51484cdf9f",
+            "sourceColumn": "BillDate",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "DueDate",
+            "dataType": "dateTime",
+            "formatString": "dd-mmm-yyyy",
+            "lineageTag": "9ce0063b-f61a-4f26-85ad-7c3768f5cc0f",
+            "sourceColumn": "DueDate",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "DepartmentID",
+            "dataType": "string",
+            "lineageTag": "1e4bc543-16c7-4880-af19-d871b9438307",
+            "sourceColumn": "DepartmentID",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Category",
+            "dataType": "string",
+            "lineageTag": "169ca66a-e975-4d51-aa50-996f971d2133",
+            "sourceColumn": "Category",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "NetAmount",
+            "dataType": "double",
+            "formatString": "#,0.00",
+            "lineageTag": "9897fa5e-e404-414c-b4f2-a365dd263dfc",
+            "sourceColumn": "NetAmount",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Tax",
+            "dataType": "double",
+            "formatString": "#,0.00",
+            "lineageTag": "279ca1bf-43ed-49bf-89f3-597df11d99cc",
+            "sourceColumn": "Tax",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Total",
+            "dataType": "double",
+            "formatString": "#,0.00",
+            "lineageTag": "c7c28d8b-0063-4fea-bc20-ac645370b584",
+            "sourceColumn": "Total",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Paid",
+            "dataType": "double",
+            "expression": "SUMX ( RELATEDTABLE ( Payments ), Payments[Amount] ) + 0",
+            "formatString": "#,0.00",
+            "lineageTag": "5063d1c8-a1ce-418b-b4a3-303861cda9ed",
+            "summarizeBy": "none",
+            "type": "calculated"
+          },
+          {
+            "name": "Outstanding",
+            "dataType": "double",
+            "expression": "ROUND ( Bills[Total] - Bills[Paid], 2 )",
+            "formatString": "#,0.00",
+            "lineageTag": "ff0929cd-6609-4634-88bb-99ba3bd9d3b9",
+            "summarizeBy": "none",
+            "type": "calculated"
+          },
+          {
+            "name": "OverdueDays",
+            "dataType": "int64",
+            "expression": "VAR rd = MAX ( Settings[ReportDate] ) RETURN IF ( Bills[Outstanding] > 0 && Bills[DueDate] < rd, DATEDIFF ( Bills[DueDate], rd, DAY ), 0 )",
+            "formatString": "0",
+            "lineageTag": "48cd7149-484b-4c87-8193-e77e6d983c48",
+            "summarizeBy": "none",
+            "type": "calculated"
+          },
+          {
+            "name": "AgeingBucket",
+            "dataType": "string",
+            "expression": "VAR d = Bills[OverdueDays] RETURN SWITCH ( TRUE (), Bills[Outstanding] <= 0, \"Settled\", d = 0, \"Not due\", d <= 30, \"1-30\", d <= 60, \"31-60\", d <= 90, \"61-90\", \"90+\" )",
+            "lineageTag": "64df3679-0bda-4078-837c-d27273847c66",
+            "sortByColumn": "BucketOrder",
+            "summarizeBy": "none",
+            "type": "calculated"
+          },
+          {
+            "name": "BucketOrder",
+            "dataType": "int64",
+            "expression": "VAR d = Bills[OverdueDays] RETURN SWITCH ( TRUE (), Bills[Outstanding] <= 0, 6, d = 0, 1, d <= 30, 2, d <= 60, 3, d <= 90, 4, 5 )",
+            "formatString": "0",
+            "isHidden": true,
+            "lineageTag": "86678ec4-5df1-4ed5-bb88-be113322ca9c",
+            "summarizeBy": "none",
+            "type": "calculated"
+          },
+          {
+            "name": "Status",
+            "dataType": "string",
+            "expression": "IF ( Bills[Outstanding] <= 0, \"Paid\", IF ( Bills[Paid] = 0, \"Unpaid\", \"Partially paid\" ) )",
+            "lineageTag": "95778cbb-a8ac-4f1e-8fd9-51723741f034",
+            "summarizeBy": "none",
+            "type": "calculated"
+          }
+        ],
+        "lineageTag": "62f7a9ae-6f40-485d-9cef-01812ea86c80",
+        "partitions": [
+          {
+            "name": "Bills",
+            "mode": "import",
+            "source": {
+              "expression": [
+                "let",
+                "    Source = Csv.Document(File.Contents(SourceFolder & \"Vendor_Invoices.csv\"), [Delimiter=\",\", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),",
+                "    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),",
+                "    Typed = Table.TransformColumnTypes(Promoted, {{\"BillID\", type text}, {\"VendorID\", type text}, {\"BillDate\", type date}, {\"DueDate\", type date}, {\"DepartmentID\", type text}, {\"Category\", type text}, {\"NetAmount\", type number}, {\"Tax\", type number}, {\"Total\", type number}}, \"en-US\")",
+                "in",
+                "    Typed"
+              ],
+              "type": "m"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Payments",
+        "columns": [
+          {
+            "name": "PaymentID",
+            "dataType": "string",
+            "lineageTag": "db85d7ab-6007-4df6-be82-7b1a5e41d327",
+            "sourceColumn": "PaymentID",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "VendorID",
+            "dataType": "string",
+            "lineageTag": "d3f404db-a4de-4c67-8108-bffada9371d5",
+            "sourceColumn": "VendorID",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "BillID",
+            "dataType": "string",
+            "lineageTag": "69e481e9-5211-4459-8af2-0b5a5d7e067b",
+            "sourceColumn": "BillID",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "PaymentDate",
+            "dataType": "dateTime",
+            "formatString": "dd-mmm-yyyy",
+            "lineageTag": "c1e85780-c2f8-4cf0-b46c-6c05d19a76b9",
+            "sourceColumn": "PaymentDate",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Amount",
+            "dataType": "double",
+            "formatString": "#,0.00",
+            "lineageTag": "6a37e3df-a576-4adf-9f45-c7a19b4c1c1a",
+            "sourceColumn": "Amount",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Mode",
+            "dataType": "string",
+            "lineageTag": "6a7d91df-0ee1-45fa-a1ab-eacd2b438219",
+            "sourceColumn": "Mode",
+            "summarizeBy": "none"
+          }
+        ],
+        "lineageTag": "141e2ff2-f3de-4cf6-9a81-24e21c4d0d34",
+        "partitions": [
+          {
+            "name": "Payments",
+            "mode": "import",
+            "source": {
+              "expression": [
+                "let",
+                "    Source = Csv.Document(File.Contents(SourceFolder & \"Vendor_Payments.csv\"), [Delimiter=\",\", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),",
+                "    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),",
+                "    Typed = Table.TransformColumnTypes(Promoted, {{\"PaymentID\", type text}, {\"VendorID\", type text}, {\"BillID\", type text}, {\"PaymentDate\", type date}, {\"Amount\", type number}, {\"Mode\", type text}}, \"en-US\")",
+                "in",
+                "    Typed"
+              ],
+              "type": "m"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Expenses",
+        "columns": [
+          {
+            "name": "ExpenseID",
+            "dataType": "string",
+            "lineageTag": "d08b108e-e27b-4450-b01d-c001dd156b53",
+            "sourceColumn": "ExpenseID",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Date",
+            "dataType": "dateTime",
+            "formatString": "dd-mmm-yyyy",
+            "lineageTag": "1260223c-1026-416e-b709-c408d11ddb26",
+            "sourceColumn": "Date",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "DepartmentID",
+            "dataType": "string",
+            "lineageTag": "8ef139f6-b6df-41f8-968c-4f9f8e5e7869",
+            "sourceColumn": "DepartmentID",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Category",
+            "dataType": "string",
+            "lineageTag": "813fc14c-7885-4f4b-a098-33410d65e45d",
+            "sourceColumn": "Category",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Description",
+            "dataType": "string",
+            "lineageTag": "8ee673cd-4df7-49ca-b98c-8762f2d090e2",
+            "sourceColumn": "Description",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Amount",
+            "dataType": "double",
+            "formatString": "#,0.00",
+            "lineageTag": "39191a2c-1466-4e4a-91d1-591817a854fb",
+            "sourceColumn": "Amount",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Tax",
+            "dataType": "double",
+            "formatString": "#,0.00",
+            "lineageTag": "d588dbab-a561-40d8-9579-bd6abfa4fa44",
+            "sourceColumn": "Tax",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Total",
+            "dataType": "double",
+            "formatString": "#,0.00",
+            "lineageTag": "48463529-9991-4288-ab35-32a4f3fec42e",
+            "sourceColumn": "Total",
+            "summarizeBy": "none"
+          }
+        ],
+        "lineageTag": "7c88edec-6b81-4157-9543-02a58861209c",
+        "partitions": [
+          {
+            "name": "Expenses",
+            "mode": "import",
+            "source": {
+              "expression": [
+                "let",
+                "    Source = Csv.Document(File.Contents(SourceFolder & \"Expenses.csv\"), [Delimiter=\",\", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),",
+                "    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),",
+                "    Typed = Table.TransformColumnTypes(Promoted, {{\"ExpenseID\", type text}, {\"Date\", type date}, {\"DepartmentID\", type text}, {\"Category\", type text}, {\"Description\", type text}, {\"Amount\", type number}, {\"Tax\", type number}, {\"Total\", type number}}, \"en-US\")",
+                "in",
+                "    Typed"
+              ],
+              "type": "m"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Bank_Statement",
+        "columns": [
+          {
+            "name": "BankTxnID",
+            "dataType": "string",
+            "lineageTag": "fe9935b6-4c82-4da0-9828-427eed8cbcb6",
+            "sourceColumn": "BankTxnID",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Date",
+            "dataType": "dateTime",
+            "formatString": "dd-mmm-yyyy",
+            "lineageTag": "f931e7ce-aef7-42fb-9685-3e14247506bd",
+            "sourceColumn": "Date",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Description",
+            "dataType": "string",
+            "lineageTag": "c77946b0-d454-4055-8399-20e9a53b5a4d",
+            "sourceColumn": "Description",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Debit",
+            "dataType": "double",
+            "formatString": "#,0.00",
+            "lineageTag": "d7c303e8-584f-4902-8b6f-c1e1061e29bc",
+            "sourceColumn": "Debit",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Credit",
+            "dataType": "double",
+            "formatString": "#,0.00",
+            "lineageTag": "11f89fa8-e810-4a73-b6fc-2d336bf8f438",
+            "sourceColumn": "Credit",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Reference",
+            "dataType": "string",
+            "lineageTag": "ac48145d-0d53-4f96-8209-f56c813eb7d1",
+            "sourceColumn": "Reference",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "NetFlow",
+            "dataType": "double",
+            "expression": "Bank_Statement[Credit] - Bank_Statement[Debit]",
+            "formatString": "#,0.00",
+            "lineageTag": "42e69341-5ecf-4efa-991a-54e27529bf33",
+            "summarizeBy": "none",
+            "type": "calculated"
+          },
+          {
+            "name": "InBook",
+            "dataType": "int64",
+            "expression": "VAR r = Bank_Statement[Reference] RETURN COUNTROWS ( FILTER ( ALL ( Cashbook[Reference], Cashbook[Debit], Cashbook[Credit] ), Cashbook[Reference] = r ) ) + 0",
+            "formatString": "0",
+            "lineageTag": "71556884-2e29-464b-8360-676d0393175b",
+            "summarizeBy": "none",
+            "type": "calculated"
+          },
+          {
+            "name": "BookNetFlow",
+            "dataType": "double",
+            "expression": "VAR r = Bank_Statement[Reference] RETURN SUMX ( FILTER ( ALL ( Cashbook[Reference], Cashbook[Debit], Cashbook[Credit] ), Cashbook[Reference] = r ), Cashbook[Debit] - Cashbook[Credit] ) + 0",
+            "formatString": "#,0.00",
+            "lineageTag": "d97bc605-1b04-43c1-b3e8-2d7ebadb87ab",
+            "summarizeBy": "none",
+            "type": "calculated"
+          },
+          {
+            "name": "AmountDiff",
+            "dataType": "double",
+            "expression": "IF ( Bank_Statement[InBook] = 0, 0, ROUND ( Bank_Statement[NetFlow] - Bank_Statement[BookNetFlow], 2 ) )",
+            "formatString": "#,0.00",
+            "lineageTag": "0707ffff-09d1-4689-a6b3-cd1b1ae350ad",
+            "summarizeBy": "none",
+            "type": "calculated"
+          },
+          {
+            "name": "MatchStatus",
+            "dataType": "string",
+            "expression": "SWITCH ( TRUE (), Bank_Statement[InBook] = 0, IF ( SEARCH ( \"SERVICE CHARGES\", Bank_Statement[Description], 1, 0 ) > 0, \"Bank charges not in books\", IF ( Bank_Statement[Debit] > 0, \"Direct debit not in books\", \"Direct credit not in books\" ) ), Bank_Statement[AmountDiff] <> 0, \"Amount mismatch\", \"Matched\" )",
+            "lineageTag": "bfd95c54-8c84-49d0-b15a-f19705b532a2",
+            "summarizeBy": "none",
+            "type": "calculated"
+          },
+          {
+            "name": "IsException",
+            "dataType": "int64",
+            "expression": "IF ( Bank_Statement[MatchStatus] IN { \"Matched\", \"Amount mismatch\" }, 0, 1 )",
+            "formatString": "0",
+            "isHidden": true,
+            "lineageTag": "8c9e5b5c-1083-431f-8922-8169ee45b454",
+            "summarizeBy": "none",
+            "type": "calculated"
+          }
+        ],
+        "lineageTag": "37cc94ae-d676-4c1b-9e18-f8bdbf126e7a",
+        "partitions": [
+          {
+            "name": "Bank_Statement",
+            "mode": "import",
+            "source": {
+              "expression": [
+                "let",
+                "    Source = Csv.Document(File.Contents(SourceFolder & \"Bank_Statement.csv\"), [Delimiter=\",\", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),",
+                "    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),",
+                "    Typed = Table.TransformColumnTypes(Promoted, {{\"BankTxnID\", type text}, {\"Date\", type date}, {\"Description\", type text}, {\"Debit\", type number}, {\"Credit\", type number}, {\"Reference\", type text}}, \"en-US\")",
+                "in",
+                "    Typed"
+              ],
+              "type": "m"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Cashbook",
+        "columns": [
+          {
+            "name": "BookTxnID",
+            "dataType": "string",
+            "lineageTag": "32072237-008f-4c99-9495-a5751819ec97",
+            "sourceColumn": "BookTxnID",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Date",
+            "dataType": "dateTime",
+            "formatString": "dd-mmm-yyyy",
+            "lineageTag": "241d4778-1d80-4112-be36-cbfb27e91aaf",
+            "sourceColumn": "Date",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Description",
+            "dataType": "string",
+            "lineageTag": "b5c6c7d0-e63c-434f-b735-a0b801ec1bc8",
+            "sourceColumn": "Description",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Debit",
+            "dataType": "double",
+            "formatString": "#,0.00",
+            "lineageTag": "0a2d8cd7-d432-41de-84c0-84f995c7e881",
+            "sourceColumn": "Debit",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Credit",
+            "dataType": "double",
+            "formatString": "#,0.00",
+            "lineageTag": "73ecfbbd-e883-46a1-bd23-0542b4511879",
+            "sourceColumn": "Credit",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Reference",
+            "dataType": "string",
+            "lineageTag": "d4d96099-b3cf-4e7e-90ed-b1bf1daed447",
+            "sourceColumn": "Reference",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "TxnType",
+            "dataType": "string",
+            "lineageTag": "267a5bf0-1541-4e14-9d0a-da24ee9ccd18",
+            "sourceColumn": "TxnType",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "NetFlow",
+            "dataType": "double",
+            "expression": "Cashbook[Debit] - Cashbook[Credit]",
+            "formatString": "#,0.00",
+            "lineageTag": "6fabb6ea-0ade-4dd4-9f3b-01bbedd59cbd",
+            "summarizeBy": "none",
+            "type": "calculated"
+          },
+          {
+            "name": "InBank",
+            "dataType": "int64",
+            "expression": "VAR r = Cashbook[Reference] RETURN COUNTROWS ( FILTER ( ALL ( Bank_Statement[Reference], Bank_Statement[Date], Bank_Statement[Debit], Bank_Statement[Credit] ), Bank_Statement[Reference] = r ) ) + 0",
+            "formatString": "0",
+            "lineageTag": "704ea910-d8e1-4619-9a65-1bf53eb42808",
+            "summarizeBy": "none",
+            "type": "calculated"
+          },
+          {
+            "name": "BankDate",
+            "dataType": "dateTime",
+            "expression": "VAR r = Cashbook[Reference] RETURN MINX ( FILTER ( ALL ( Bank_Statement[Reference], Bank_Statement[Date], Bank_Statement[Debit], Bank_Statement[Credit] ), Bank_Statement[Reference] = r ), Bank_Statement[Date] )",
+            "formatString": "dd-mmm-yyyy",
+            "lineageTag": "f3023f6d-3f29-4a27-94cd-dca23c47c3c2",
+            "summarizeBy": "none",
+            "type": "calculated"
+          },
+          {
+            "name": "BankNetFlow",
+            "dataType": "double",
+            "expression": "VAR r = Cashbook[Reference] RETURN SUMX ( FILTER ( ALL ( Bank_Statement[Reference], Bank_Statement[Date], Bank_Statement[Debit], Bank_Statement[Credit] ), Bank_Statement[Reference] = r ), Bank_Statement[Credit] - Bank_Statement[Debit] ) + 0",
+            "formatString": "#,0.00",
+            "lineageTag": "261eaf94-fca5-4c43-8a2b-eec1f0e1114e",
+            "summarizeBy": "none",
+            "type": "calculated"
+          },
+          {
+            "name": "AmountDiff",
+            "dataType": "double",
+            "expression": "IF ( Cashbook[InBank] = 0, 0, ROUND ( Cashbook[NetFlow] - Cashbook[BankNetFlow], 2 ) )",
+            "formatString": "#,0.00",
+            "lineageTag": "da837516-1a61-4241-8afb-084aedda41af",
+            "summarizeBy": "none",
+            "type": "calculated"
+          },
+          {
+            "name": "DayLag",
+            "dataType": "int64",
+            "expression": "IF ( Cashbook[InBank] = 0, BLANK (), DATEDIFF ( Cashbook[Date], Cashbook[BankDate], DAY ) )",
+            "formatString": "0",
+            "lineageTag": "723112a9-d16a-42e3-8e2a-d86e446a0135",
+            "summarizeBy": "none",
+            "type": "calculated"
+          },
+          {
+            "name": "MatchStatus",
+            "dataType": "string",
+            "expression": "VAR rd = MAX ( Settings[ReportDate] ) VAR tol = MAX ( Settings[DateTolerance] ) RETURN SWITCH ( TRUE (), Cashbook[InBank] = 0, IF ( DATEDIFF ( Cashbook[Date], rd, DAY ) > tol, \"Unmatched - investigate\", IF ( Cashbook[NetFlow] > 0, \"Deposit in transit\", \"Outstanding cheque\" ) ), Cashbook[AmountDiff] <> 0, \"Amount mismatch\", Cashbook[DayLag] > tol, \"Date outside tolerance\", Cashbook[DayLag] > 0, \"Matched - timing difference\", \"Matched\" )",
+            "lineageTag": "315d6444-e206-4bb1-950d-9800ac43ec0a",
+            "summarizeBy": "none",
+            "type": "calculated"
+          },
+          {
+            "name": "IsException",
+            "dataType": "int64",
+            "expression": "IF ( Cashbook[MatchStatus] IN { \"Matched\", \"Matched - timing difference\" }, 0, 1 )",
+            "formatString": "0",
+            "isHidden": true,
+            "lineageTag": "7430ac47-ccd7-426e-9594-46edad09e3aa",
+            "summarizeBy": "none",
+            "type": "calculated"
+          }
+        ],
+        "lineageTag": "9dd4d45d-75cf-4773-8a2c-80cf5910018e",
+        "partitions": [
+          {
+            "name": "Cashbook",
+            "mode": "import",
+            "source": {
+              "expression": [
+                "let",
+                "    Source = Csv.Document(File.Contents(SourceFolder & \"Cashbook.csv\"), [Delimiter=\",\", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),",
+                "    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),",
+                "    Typed = Table.TransformColumnTypes(Promoted, {{\"BookTxnID\", type text}, {\"Date\", type date}, {\"Description\", type text}, {\"Debit\", type number}, {\"Credit\", type number}, {\"Reference\", type text}, {\"TxnType\", type text}}, \"en-US\")",
+                "in",
+                "    Typed"
+              ],
+              "type": "m"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Budget",
+        "columns": [
+          {
+            "name": "Month",
+            "dataType": "dateTime",
+            "formatString": "dd-mmm-yyyy",
+            "lineageTag": "a46ec08d-8c20-4d85-bd63-3f08a8d52933",
+            "sourceColumn": "Month",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "DepartmentID",
+            "dataType": "string",
+            "lineageTag": "7bca520e-e3ad-4f6a-b312-785fb48a156a",
+            "sourceColumn": "DepartmentID",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "RevenueBudget",
+            "dataType": "double",
+            "formatString": "#,0.00",
+            "lineageTag": "461c8cc3-dec7-47d0-a481-c611f3cefe32",
+            "sourceColumn": "RevenueBudget",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "ExpenseBudget",
+            "dataType": "double",
+            "formatString": "#,0.00",
+            "lineageTag": "54e3b764-f7e4-467e-adb8-699924a70b1e",
+            "sourceColumn": "ExpenseBudget",
+            "summarizeBy": "none"
+          }
+        ],
+        "lineageTag": "a7b2ebd8-eda5-43f4-a003-90ec0f1ac449",
+        "partitions": [
+          {
+            "name": "Budget",
+            "mode": "import",
+            "source": {
+              "expression": [
+                "let",
+                "    Source = Csv.Document(File.Contents(SourceFolder & \"Monthly_Budget.csv\"), [Delimiter=\",\", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),",
+                "    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),",
+                "    Typed = Table.TransformColumnTypes(Promoted, {{\"Month\", type date}, {\"DepartmentID\", type text}, {\"RevenueBudget\", type number}, {\"ExpenseBudget\", type number}}, \"en-US\")",
+                "in",
+                "    Typed"
+              ],
+              "type": "m"
+            }
+          }
+        ]
+      },
+      {
+        "name": "DimDate",
+        "columns": [
+          {
+            "name": "Date",
+            "dataType": "dateTime",
+            "formatString": "dd-mmm-yyyy",
+            "isKey": true,
+            "lineageTag": "b1806ab6-4354-4810-8d44-6f2ff3674b1e",
+            "sourceColumn": "Date",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "MonthStart",
+            "dataType": "dateTime",
+            "formatString": "mmm-yy",
+            "lineageTag": "c21935b3-3931-464d-98da-596da08b3dfa",
+            "sourceColumn": "MonthStart",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "MonthName",
+            "dataType": "string",
+            "lineageTag": "dc3d2002-4851-4e94-a0f5-6eaadeaf7e9f",
+            "sortByColumn": "MonthKey",
+            "sourceColumn": "MonthName",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "MonthKey",
+            "dataType": "int64",
+            "formatString": "0",
+            "isHidden": true,
+            "lineageTag": "9b795051-0b13-4b58-94ee-0a0abd43c6d9",
+            "sourceColumn": "MonthKey",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "FYMonthNo",
+            "dataType": "int64",
+            "formatString": "0",
+            "isHidden": true,
+            "lineageTag": "d75301d9-9137-4bca-aa26-2cb2b7e86913",
+            "sourceColumn": "FYMonthNo",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "FYQuarter",
+            "dataType": "string",
+            "lineageTag": "de3540c7-a9e8-4671-bf14-ff885045b7f0",
+            "sourceColumn": "FYQuarter",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "FinancialYear",
+            "dataType": "string",
+            "lineageTag": "cf3634e9-0870-4018-bb99-451b928b23ab",
+            "sourceColumn": "FinancialYear",
+            "summarizeBy": "none"
+          }
+        ],
+        "dataCategory": "Time",
+        "lineageTag": "c4cd21a8-dbcd-4eca-8fd8-0ddfd8d8a007",
+        "partitions": [
+          {
+            "name": "DimDate",
+            "mode": "import",
+            "source": {
+              "expression": [
+                "let",
+                "    StartDate = #date(2025, 4, 1),",
+                "    EndDate = #date(2026, 3, 31),",
+                "    Dates = List.Dates(StartDate, Duration.Days(EndDate - StartDate) + 1, #duration(1, 0, 0, 0)),",
+                "    T = Table.FromList(Dates, Splitter.SplitByNothing(), {\"Date\"}),",
+                "    Typed = Table.TransformColumnTypes(T, {{\"Date\", type date}}),",
+                "    AddMonthStart = Table.AddColumn(Typed, \"MonthStart\", each Date.StartOfMonth([Date]), type date),",
+                "    AddMonthName = Table.AddColumn(AddMonthStart, \"MonthName\", each Date.ToText([Date], \"MMM-yy\", \"en-US\"), type text),",
+                "    AddMonthKey = Table.AddColumn(AddMonthName, \"MonthKey\", each Date.Year([Date]) * 100 + Date.Month([Date]), Int64.Type),",
+                "    AddFYMonth = Table.AddColumn(AddMonthKey, \"FYMonthNo\", each Number.Mod(Date.Month([Date]) + 8, 12) + 1, Int64.Type),",
+                "    AddQuarter = Table.AddColumn(AddFYMonth, \"FYQuarter\", each \"Q\" & Text.From(Number.RoundUp([FYMonthNo] / 3)), type text),",
+                "    AddFY = Table.AddColumn(AddQuarter, \"FinancialYear\", each let y = if Date.Month([Date]) >= 4 then Date.Year([Date]) else Date.Year([Date]) - 1 in \"FY\" & Text.From(y) & \"-\" & Text.End(Text.From(y + 1), 2), type text)",
+                "in",
+                "    AddFY"
+              ],
+              "type": "m"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Settings",
+        "columns": [
+          {
+            "name": "ReportDate",
+            "dataType": "dateTime",
+            "formatString": "dd-mmm-yyyy",
+            "lineageTag": "075b9a48-5709-40b9-ad76-d3d3167b1648",
+            "sourceColumn": "ReportDate",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "TaxRate",
+            "dataType": "double",
+            "formatString": "0.0%",
+            "lineageTag": "98f22a1e-4d07-4ff2-986a-ab4d2ada66fa",
+            "sourceColumn": "TaxRate",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "DateTolerance",
+            "dataType": "int64",
+            "formatString": "0",
+            "lineageTag": "a85f03b0-1822-4e48-ba44-971b4ae0c9f4",
+            "sourceColumn": "DateTolerance",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Coll_DueInMonth",
+            "dataType": "double",
+            "formatString": "0.0%",
+            "lineageTag": "96c9a121-89d5-4817-ae14-25734d9c9fee",
+            "sourceColumn": "Coll_DueInMonth",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Coll_1_30",
+            "dataType": "double",
+            "formatString": "0.0%",
+            "lineageTag": "5f90a737-083f-43d5-974b-f0fed8495ff6",
+            "sourceColumn": "Coll_1_30",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Coll_31_60",
+            "dataType": "double",
+            "formatString": "0.0%",
+            "lineageTag": "b14c5ba7-6e33-49a3-ab58-9ce806bac4c7",
+            "sourceColumn": "Coll_31_60",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Coll_61_90",
+            "dataType": "double",
+            "formatString": "0.0%",
+            "lineageTag": "421bd21c-4e64-4a24-b505-5a79f506cfc9",
+            "sourceColumn": "Coll_61_90",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Coll_90Plus",
+            "dataType": "double",
+            "formatString": "0.0%",
+            "lineageTag": "9470ff17-a10e-470a-b67c-35794c6a5074",
+            "sourceColumn": "Coll_90Plus",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Pay_DueInMonth",
+            "dataType": "double",
+            "formatString": "0.0%",
+            "lineageTag": "205678f2-88a8-4d10-b4e5-bc9be7cd9010",
+            "sourceColumn": "Pay_DueInMonth",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Pay_Overdue",
+            "dataType": "double",
+            "formatString": "0.0%",
+            "lineageTag": "2d2f00d5-f6b9-44d1-9c12-7b7a67a855ad",
+            "sourceColumn": "Pay_Overdue",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "RecurringMonths",
+            "dataType": "int64",
+            "formatString": "0",
+            "lineageTag": "f45be064-fe35-4ee4-b7b2-f2c6a33ae807",
+            "sourceColumn": "RecurringMonths",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "ProjectSpend",
+            "dataType": "double",
+            "formatString": "#,0",
+            "lineageTag": "630cfecd-3fc3-42b5-9559-83ddd9a62200",
+            "sourceColumn": "ProjectSpend",
+            "summarizeBy": "none"
+          }
+        ],
+        "isHidden": true,
+        "lineageTag": "ff56ea4b-8196-43e7-8fbb-120d0219c34f",
+        "partitions": [
+          {
+            "name": "Settings",
+            "mode": "import",
+            "source": {
+              "expression": [
+                "let",
+                "    Source = #table(type table [ReportDate = date, TaxRate = number, DateTolerance = Int64.Type, Coll_DueInMonth = number, Coll_1_30 = number, Coll_31_60 = number, Coll_61_90 = number, Coll_90Plus = number, Pay_DueInMonth = number, Pay_Overdue = number, RecurringMonths = Int64.Type, ProjectSpend = number],",
+                "        {{#date(2026, 3, 31), 0.2517, 5, 0.9, 0.7, 0.5, 0.3, 0, 1, 0.8, 3, 300000}})",
+                "in",
+                "    Source"
+              ],
+              "type": "m"
+            }
+          }
+        ]
+      },
+      {
+        "name": "PnL_Entries",
+        "columns": [
+          {
+            "name": "Date",
+            "dataType": "dateTime",
+            "formatString": "dd-mmm-yyyy",
+            "lineageTag": "56f30bb1-7dbd-4121-9226-0a3ce5ee7d23",
+            "sourceColumn": "Date",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "DepartmentID",
+            "dataType": "string",
+            "isHidden": true,
+            "lineageTag": "010f7c45-93e3-423e-bdee-065c34d73bd2",
+            "sourceColumn": "DepartmentID",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Line",
+            "dataType": "string",
+            "lineageTag": "0be187dd-4ab8-429d-9b28-6cbb04018fd2",
+            "sortByColumn": "LineOrder",
+            "sourceColumn": "Line",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "LineGroup",
+            "dataType": "string",
+            "lineageTag": "01147315-defa-43dd-a1a5-e7757bfebc1d",
+            "sortByColumn": "GroupOrder",
+            "sourceColumn": "LineGroup",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Amount",
+            "dataType": "double",
+            "formatString": "#,0.00",
+            "isHidden": true,
+            "lineageTag": "1829e3d1-785b-4c2d-a260-37da7fd4adc1",
+            "sourceColumn": "Amount",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "SignedAmount",
+            "dataType": "double",
+            "formatString": "#,0.00",
+            "isHidden": true,
+            "lineageTag": "10c65944-58d0-4bfe-9fcf-2f2672ce0e78",
+            "sourceColumn": "SignedAmount",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "GroupOrder",
+            "dataType": "int64",
+            "formatString": "0",
+            "isHidden": true,
+            "lineageTag": "30f86cc8-cebb-4ea5-bf98-aae09d78cbfe",
+            "sourceColumn": "GroupOrder",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "LineOrder",
+            "dataType": "int64",
+            "formatString": "0",
+            "isHidden": true,
+            "lineageTag": "af7171c2-5bbb-4030-9ef4-204b315ce661",
+            "sourceColumn": "LineOrder",
+            "summarizeBy": "none"
+          }
+        ],
+        "lineageTag": "c3cc7eb6-d4c7-4dfd-a20d-934e28e097c5",
+        "partitions": [
+          {
+            "name": "PnL_Entries",
+            "mode": "import",
+            "source": {
+              "expression": [
+                "let",
+                "    S = Table.RenameColumns(Table.SelectColumns(Sales, {\"InvoiceDate\", \"NetAmount\"}), {{\"InvoiceDate\", \"Date\"}, {\"NetAmount\", \"Amount\"}}),",
+                "    S2 = Table.AddColumn(Table.AddColumn(S, \"DepartmentID\", each \"D01\", type text), \"Line\", each \"Revenue\", type text),",
+                "    B = Table.RenameColumns(Table.SelectColumns(Bills, {\"BillDate\", \"NetAmount\", \"DepartmentID\", \"Category\"}), {{\"BillDate\", \"Date\"}, {\"NetAmount\", \"Amount\"}, {\"Category\", \"Line\"}}),",
+                "    E = Table.RenameColumns(Table.SelectColumns(Expenses, {\"Date\", \"Amount\", \"DepartmentID\", \"Category\"}), {{\"Category\", \"Line\"}}),",
+                "    All = Table.Combine({S2, B, E}),",
+                "    AddGroup = Table.AddColumn(All, \"LineGroup\", each if [Line] = \"Revenue\" then \"Revenue\" else if [Line] = \"Inventory Purchase\" then \"Cost of goods sold\" else if [Line] = \"Finance Cost - Loan Interest\" then \"Finance cost\" else \"Operating expenses\", type text),",
+                "    AddGroupOrder = Table.AddColumn(AddGroup, \"GroupOrder\", each if [LineGroup] = \"Revenue\" then 1 else if [LineGroup] = \"Cost of goods sold\" then 2 else if [LineGroup] = \"Operating expenses\" then 3 else 4, Int64.Type),",
+                "    LineOrderList = {\"Revenue\", \"Inventory Purchase\", \"Freight & Logistics\", \"Packaging\", \"Marketing Services\", \"IT Services\", \"Salaries & Wages\", \"Rent\", \"Utilities\", \"Software Subscriptions\", \"Digital Advertising\", \"Travel & Conveyance\", \"Recruitment\", \"Professional Fees\", \"Bank Charges\", \"Store Expansion\", \"Finance Cost - Loan Interest\"},",
+                "    AddLineOrder = Table.AddColumn(AddGroupOrder, \"LineOrder\", each (List.PositionOf(LineOrderList, [Line]) + 1), Int64.Type),",
+                "    AddSigned = Table.AddColumn(AddLineOrder, \"SignedAmount\", each if [LineGroup] = \"Revenue\" then [Amount] else -[Amount], type number),",
+                "    Typed = Table.TransformColumnTypes(AddSigned, {{\"Date\", type date}, {\"Amount\", type number}, {\"DepartmentID\", type text}, {\"Line\", type text}})",
+                "in",
+                "    Typed"
+              ],
+              "type": "m"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Rec_Exceptions",
+        "columns": [
+          {
+            "name": "Side",
+            "dataType": "string",
+            "isNameInferred": true,
+            "lineageTag": "8d753cf8-baf6-46e7-8b55-93626a8531b4",
+            "sourceColumn": "[Side]",
+            "summarizeBy": "none",
+            "type": "calculatedTableColumn"
+          },
+          {
+            "name": "Date",
+            "dataType": "dateTime",
+            "formatString": "dd-mmm-yyyy",
+            "isNameInferred": true,
+            "lineageTag": "f76e1f20-f950-472b-b1b7-63df1cec8a75",
+            "sourceColumn": "[Date]",
+            "summarizeBy": "none",
+            "type": "calculatedTableColumn"
+          },
+          {
+            "name": "Reference",
+            "dataType": "string",
+            "isNameInferred": true,
+            "lineageTag": "1b3f2153-84b3-41ed-987d-419bb8a6e56c",
+            "sourceColumn": "[Reference]",
+            "summarizeBy": "none",
+            "type": "calculatedTableColumn"
+          },
+          {
+            "name": "Description",
+            "dataType": "string",
+            "isNameInferred": true,
+            "lineageTag": "9ad617c4-88b3-4745-a0f5-6fdf968d2d74",
+            "sourceColumn": "[Description]",
+            "summarizeBy": "none",
+            "type": "calculatedTableColumn"
+          },
+          {
+            "name": "Amount",
+            "dataType": "double",
+            "formatString": "#,0.00",
+            "isNameInferred": true,
+            "lineageTag": "d2edfe04-df35-4134-b2ed-13e4f954e0e0",
+            "sourceColumn": "[Amount]",
+            "summarizeBy": "none",
+            "type": "calculatedTableColumn"
+          },
+          {
+            "name": "Status",
+            "dataType": "string",
+            "isNameInferred": true,
+            "lineageTag": "cadf7797-3db4-40a8-b087-f5630388b863",
+            "sourceColumn": "[Status]",
+            "summarizeBy": "none",
+            "type": "calculatedTableColumn"
+          }
+        ],
+        "lineageTag": "1852af12-8e11-4e0c-9689-17242aeb0fa0",
+        "partitions": [
+          {
+            "name": "Rec_Exceptions",
+            "mode": "import",
+            "source": {
+              "expression": "UNION ( SELECTCOLUMNS ( FILTER ( Cashbook, Cashbook[IsException] = 1 ), \"Side\", \"Cashbook\", \"Date\", Cashbook[Date], \"Reference\", Cashbook[Reference], \"Description\", Cashbook[Description], \"Amount\", Cashbook[NetFlow], \"Status\", Cashbook[MatchStatus] ), SELECTCOLUMNS ( FILTER ( Bank_Statement, Bank_Statement[IsException] = 1 ), \"Side\", \"Bank statement\", \"Date\", Bank_Statement[Date], \"Reference\", Bank_Statement[Reference], \"Description\", Bank_Statement[Description], \"Amount\", Bank_Statement[NetFlow], \"Status\", Bank_Statement[MatchStatus] ) )",
+              "type": "calculated"
+            }
+          }
+        ]
+      },
+      {
+        "name": "_Measures",
+        "columns": [
+          {
+            "name": "Blank",
+            "dataType": "string",
+            "isHidden": true,
+            "lineageTag": "a182096b-0c56-4224-b5aa-ffd3dda9a607",
+            "sourceColumn": "Blank",
+            "summarizeBy": "none"
+          }
+        ],
+        "lineageTag": "2dc20b31-968d-493c-9ae8-42599712eee9",
+        "measures": [
+          {
+            "name": "Revenue",
+            "description": "Net sales excl. GST, duplicate invoice removed",
+            "displayFolder": "1 P&L",
+            "expression": "SUM ( Sales[NetAmount] )",
+            "formatString": "#,0",
+            "lineageTag": "15f41935-967f-4421-87ab-4646269902b5"
+          },
+          {
+            "name": "COGS",
+            "displayFolder": "1 P&L",
+            "expression": "CALCULATE ( SUM ( Bills[NetAmount] ), Bills[Category] = \"Inventory Purchase\" )",
+            "formatString": "#,0",
+            "lineageTag": "fef022fe-027d-45c5-b2bf-93d89d9973c8"
+          },
+          {
+            "name": "Gross Profit",
+            "displayFolder": "1 P&L",
+            "expression": "[Revenue] - [COGS]",
+            "formatString": "#,0",
+            "lineageTag": "250a1447-1030-4396-a70e-fbd485372ac5"
+          },
+          {
+            "name": "Gross Margin %",
+            "displayFolder": "1 P&L",
+            "expression": "DIVIDE ( [Gross Profit], [Revenue] )",
+            "formatString": "0.0%",
+            "lineageTag": "30001220-f26e-4ace-a7ad-4bdd1419f414"
+          },
+          {
+            "name": "Operating Expenses",
+            "displayFolder": "1 P&L",
+            "expression": "CALCULATE ( SUM ( Bills[NetAmount] ), Bills[Category] <> \"Inventory Purchase\" ) + CALCULATE ( SUM ( Expenses[Amount] ), Expenses[Category] <> \"Finance Cost - Loan Interest\" )",
+            "formatString": "#,0",
+            "lineageTag": "3a7e1be7-d2a4-4c0d-955a-ac1255e83508"
+          },
+          {
+            "name": "Operating Profit",
+            "displayFolder": "1 P&L",
+            "expression": "[Gross Profit] - [Operating Expenses]",
+            "formatString": "#,0",
+            "lineageTag": "43c3ebe3-de24-43e2-a803-c843a14a9134"
+          },
+          {
+            "name": "Operating Margin %",
+            "displayFolder": "1 P&L",
+            "expression": "DIVIDE ( [Operating Profit], [Revenue] )",
+            "formatString": "0.0%",
+            "lineageTag": "7bf0f303-a67e-44d1-8034-a06893d7b344"
+          },
+          {
+            "name": "Finance Cost",
+            "displayFolder": "1 P&L",
+            "expression": "CALCULATE ( SUM ( Expenses[Amount] ), Expenses[Category] = \"Finance Cost - Loan Interest\" )",
+            "formatString": "#,0",
+            "lineageTag": "b086f493-d11f-4745-8650-ec5f3bc0efe1"
+          },
+          {
+            "name": "Profit Before Tax",
+            "displayFolder": "1 P&L",
+            "expression": "[Operating Profit] - [Finance Cost]",
+            "formatString": "#,0",
+            "lineageTag": "7dad5c3b-ed65-4b06-9790-fd62a3023257"
+          },
+          {
+            "name": "Tax Provision",
+            "displayFolder": "1 P&L",
+            "expression": "[Profit Before Tax] * MAX ( Settings[TaxRate] )",
+            "formatString": "#,0",
+            "lineageTag": "8e1ce9a2-7527-4944-aa92-d02d1fbf15dd"
+          },
+          {
+            "name": "Net Profit",
+            "displayFolder": "1 P&L",
+            "expression": "[Profit Before Tax] - [Tax Provision]",
+            "formatString": "#,0",
+            "lineageTag": "64f27b8e-c1a3-44f6-9be4-81e2054fc789"
+          },
+          {
+            "name": "Net Margin %",
+            "displayFolder": "1 P&L",
+            "expression": "DIVIDE ( [Net Profit], [Revenue] )",
+            "formatString": "0.0%",
+            "lineageTag": "5107e626-608b-4bf8-890a-0f57d051f517"
+          },
+          {
+            "name": "P&L Amount",
+            "description": "Revenue positive, costs negative; grand total = profit before tax",
+            "displayFolder": "1 P&L",
+            "expression": "SUM ( PnL_Entries[SignedAmount] )",
+            "formatString": "#,0",
+            "lineageTag": "dee0b4b6-628a-4fe7-adff-3e0aa43ffeaa"
+          },
+          {
+            "name": "AR Outstanding",
+            "displayFolder": "2 AR & AP",
+            "expression": "SUM ( Sales[Outstanding] )",
+            "formatString": "#,0",
+            "lineageTag": "7ff24c03-de46-4470-b9ad-6ad46b66c8ec"
+          },
+          {
+            "name": "AR Overdue",
+            "displayFolder": "2 AR & AP",
+            "expression": "CALCULATE ( SUM ( Sales[Outstanding] ), Sales[OverdueDays] > 0 )",
+            "formatString": "#,0",
+            "lineageTag": "ec1e7c73-22e6-417c-9021-c959b79a5cbf"
+          },
+          {
+            "name": "AR Overdue %",
+            "displayFolder": "2 AR & AP",
+            "expression": "DIVIDE ( [AR Overdue], [AR Outstanding] )",
+            "formatString": "0.0%",
+            "lineageTag": "64b4cecd-c685-4bef-885a-ccc46424b31c"
+          },
+          {
+            "name": "AR Max Days Overdue",
+            "displayFolder": "2 AR & AP",
+            "expression": "MAX ( Sales[OverdueDays] )",
+            "formatString": "0",
+            "lineageTag": "37139c0b-9298-4f33-ab9a-df2154c12880"
+          },
+          {
+            "name": "DSO (days)",
+            "displayFolder": "2 AR & AP",
+            "expression": "DIVIDE ( [AR Outstanding], SUM ( Sales[Total] ) ) * 365",
+            "formatString": "0.0",
+            "lineageTag": "e03fd3cb-49b8-40bc-9aa5-39ff690e451b"
+          },
+          {
+            "name": "AP Outstanding",
+            "displayFolder": "2 AR & AP",
+            "expression": "SUM ( Bills[Outstanding] )",
+            "formatString": "#,0",
+            "lineageTag": "24145ac4-9bd6-49cc-9eb4-6346a39c26d0"
+          },
+          {
+            "name": "AP Overdue",
+            "displayFolder": "2 AR & AP",
+            "expression": "CALCULATE ( SUM ( Bills[Outstanding] ), Bills[OverdueDays] > 0 )",
+            "formatString": "#,0",
+            "lineageTag": "95ddd9b3-3dc5-4b66-8004-64ed492fef52"
+          },
+          {
+            "name": "AP Overdue %",
+            "displayFolder": "2 AR & AP",
+            "expression": "DIVIDE ( [AP Overdue], [AP Outstanding] )",
+            "formatString": "0.0%",
+            "lineageTag": "7bae28a9-6e6e-4fd0-9622-f018213fdf3b"
+          },
+          {
+            "name": "AP Max Days Overdue",
+            "displayFolder": "2 AR & AP",
+            "expression": "MAX ( Bills[OverdueDays] )",
+            "formatString": "0",
+            "lineageTag": "a801d39c-85ce-4061-81e7-2e5c08cbec0b"
+          },
+          {
+            "name": "DPO (days)",
+            "displayFolder": "2 AR & AP",
+            "expression": "DIVIDE ( [AP Outstanding], SUM ( Bills[Total] ) ) * 365",
+            "formatString": "0.0",
+            "lineageTag": "fc1f00f6-969b-4c62-bc9d-2d592daffc5b"
+          },
+          {
+            "name": "Revenue Budget",
+            "displayFolder": "3 Budget",
+            "expression": "SUM ( Budget[RevenueBudget] )",
+            "formatString": "#,0",
+            "lineageTag": "905cbd9e-ee0a-4cf3-b607-f53509fe2d2c"
+          },
+          {
+            "name": "Revenue Variance",
+            "displayFolder": "3 Budget",
+            "expression": "[Revenue] - [Revenue Budget]",
+            "formatString": "#,0",
+            "lineageTag": "455ffeaa-ace7-404e-80ea-acc36628838d"
+          },
+          {
+            "name": "Revenue Variance %",
+            "description": "Blank when budget is zero (defined zero-budget treatment)",
+            "displayFolder": "3 Budget",
+            "expression": "IF ( [Revenue Budget] = 0, BLANK (), DIVIDE ( [Revenue Variance], [Revenue Budget] ) )",
+            "formatString": "0.0%",
+            "lineageTag": "cf9caee8-c0b9-4c52-8fe8-f6d87981119d"
+          },
+          {
+            "name": "Expense Budget",
+            "displayFolder": "3 Budget",
+            "expression": "SUM ( Budget[ExpenseBudget] )",
+            "formatString": "#,0",
+            "lineageTag": "3802c07f-25be-4feb-baa4-32bae1d0a35a"
+          },
+          {
+            "name": "Actual Expense",
+            "description": "All costs excl. GST incl. COGS, budget basis",
+            "displayFolder": "3 Budget",
+            "expression": "SUM ( Bills[NetAmount] ) + SUM ( Expenses[Amount] )",
+            "formatString": "#,0",
+            "lineageTag": "413e375f-daf7-464f-828d-3a3a4ef4f577"
+          },
+          {
+            "name": "Expense Variance",
+            "displayFolder": "3 Budget",
+            "expression": "[Actual Expense] - [Expense Budget]",
+            "formatString": "#,0",
+            "lineageTag": "b1f91867-8065-43cf-a633-907093a7d79f"
+          },
+          {
+            "name": "Expense Variance %",
+            "description": "Blank when budget is zero (defined zero-budget treatment)",
+            "displayFolder": "3 Budget",
+            "expression": "IF ( [Expense Budget] = 0, BLANK (), DIVIDE ( [Expense Variance], [Expense Budget] ) )",
+            "formatString": "0.0%",
+            "lineageTag": "dab00fda-d6ab-471a-8248-89c89b2109e6"
+          },
+          {
+            "name": "Expense Status",
+            "displayFolder": "3 Budget",
+            "expression": "IF ( [Expense Budget] = 0, IF ( [Actual Expense] > 0, \"Unbudgeted spend\", BLANK () ), IF ( [Expense Variance] <= 0, \"Favourable\", \"Unfavourable\" ) )",
+            "formatString": "General",
+            "lineageTag": "d684ffec-7f8b-40cb-9282-250ad9242d9a"
+          },
+          {
+            "name": "Cash Inflows",
+            "displayFolder": "4 Cash",
+            "expression": "SUM ( Cashbook[Debit] )",
+            "formatString": "#,0",
+            "lineageTag": "3d6472a6-5227-4cfc-944d-21b93ddb499c"
+          },
+          {
+            "name": "Cash Outflows",
+            "displayFolder": "4 Cash",
+            "expression": "SUM ( Cashbook[Credit] )",
+            "formatString": "#,0",
+            "lineageTag": "1e104f13-0737-4250-8ccc-d4321479d79d"
+          },
+          {
+            "name": "Net Cash Flow",
+            "displayFolder": "4 Cash",
+            "expression": "[Cash Inflows] - [Cash Outflows]",
+            "formatString": "#,0",
+            "lineageTag": "9ccce64c-0f39-4df8-b710-edd108cd5b89"
+          },
+          {
+            "name": "Opening Cash",
+            "displayFolder": "4 Cash",
+            "expression": "VAR d0 = MIN ( DimDate[Date] ) RETURN CALCULATE ( SUM ( Opening_Balances[OpeningAmount] ), Opening_Balances[Account] = \"Cash at Bank - Cashbook\" ) + CALCULATE ( SUM ( Cashbook[Debit] ) - SUM ( Cashbook[Credit] ), DimDate[Date] < d0, REMOVEFILTERS ( DimDate ) )",
+            "formatString": "#,0",
+            "lineageTag": "a1638fdb-57c6-4fee-be14-220cd50392b5"
+          },
+          {
+            "name": "Closing Cash",
+            "displayFolder": "4 Cash",
+            "expression": "VAR d1 = MAX ( DimDate[Date] ) RETURN CALCULATE ( SUM ( Opening_Balances[OpeningAmount] ), Opening_Balances[Account] = \"Cash at Bank - Cashbook\" ) + CALCULATE ( SUM ( Cashbook[Debit] ) - SUM ( Cashbook[Credit] ), DimDate[Date] <= d1, REMOVEFILTERS ( DimDate ) )",
+            "formatString": "#,0",
+            "lineageTag": "d3f53fd5-c8ef-4c0e-8650-2eda60bb1e7b"
+          },
+          {
+            "name": "Bank Closing Balance",
+            "displayFolder": "4 Cash",
+            "expression": "VAR d1 = MAX ( DimDate[Date] ) RETURN CALCULATE ( SUM ( Opening_Balances[OpeningAmount] ), Opening_Balances[Account] = \"Cash at Bank - Bank Statement\" ) + CALCULATE ( SUM ( Bank_Statement[Credit] ) - SUM ( Bank_Statement[Debit] ), DimDate[Date] <= d1, REMOVEFILTERS ( DimDate ) )",
+            "formatString": "#,0",
+            "lineageTag": "1464f6ce-b93b-49fa-ab9c-7d728a2f6632"
+          },
+          {
+            "name": "Book vs Bank Difference",
+            "displayFolder": "4 Cash",
+            "expression": "[Closing Cash] - [Bank Closing Balance]",
+            "formatString": "#,0",
+            "lineageTag": "782c81e6-4c56-4c2a-b4d2-7c81a7a2d5c9"
+          },
+          {
+            "name": "Rec: Bank Balance",
+            "displayFolder": "5 Bank Rec",
+            "expression": "CALCULATE ( SUM ( Opening_Balances[OpeningAmount] ), Opening_Balances[Account] = \"Cash at Bank - Bank Statement\" ) + CALCULATE ( SUM ( Bank_Statement[Credit] ) - SUM ( Bank_Statement[Debit] ), REMOVEFILTERS () )",
+            "formatString": "#,0.00",
+            "lineageTag": "c4aaeb00-0243-419d-b08c-1dd7ef84fdff"
+          },
+          {
+            "name": "Rec: Deposits in Transit",
+            "displayFolder": "5 Bank Rec",
+            "expression": "CALCULATE ( SUM ( Cashbook[Debit] ), Cashbook[MatchStatus] = \"Deposit in transit\", REMOVEFILTERS () )",
+            "formatString": "#,0.00",
+            "lineageTag": "5f1573c0-675c-4588-83b5-5bee9baccf48"
+          },
+          {
+            "name": "Rec: Outstanding Cheques",
+            "displayFolder": "5 Bank Rec",
+            "expression": "CALCULATE ( SUM ( Cashbook[Credit] ), Cashbook[MatchStatus] = \"Outstanding cheque\", REMOVEFILTERS () )",
+            "formatString": "#,0.00",
+            "lineageTag": "c85173e8-8ad9-49c5-82ab-c71287a3c5ad"
+          },
+          {
+            "name": "Rec: Adjusted Bank Balance",
+            "displayFolder": "5 Bank Rec",
+            "expression": "[Rec: Bank Balance] + [Rec: Deposits in Transit] - [Rec: Outstanding Cheques]",
+            "formatString": "#,0.00",
+            "lineageTag": "53c154a8-2a27-4287-b0ac-15761ec2831b"
+          },
+          {
+            "name": "Rec: Book Balance",
+            "displayFolder": "5 Bank Rec",
+            "expression": "CALCULATE ( SUM ( Opening_Balances[OpeningAmount] ), Opening_Balances[Account] = \"Cash at Bank - Cashbook\" ) + CALCULATE ( SUM ( Cashbook[Debit] ) - SUM ( Cashbook[Credit] ), REMOVEFILTERS () )",
+            "formatString": "#,0.00",
+            "lineageTag": "e97abb55-5ffd-4c0d-8037-ea0a8b6b2419"
+          },
+          {
+            "name": "Rec: Bank Items Not in Books",
+            "displayFolder": "5 Bank Rec",
+            "expression": "CALCULATE ( SUM ( Bank_Statement[Credit] ) - SUM ( Bank_Statement[Debit] ), Bank_Statement[InBook] = 0, REMOVEFILTERS () )",
+            "formatString": "#,0.00",
+            "lineageTag": "59faa92f-1d6e-4137-836c-5b6ebe143279"
+          },
+          {
+            "name": "Rec: Cashbook Error Correction",
+            "displayFolder": "5 Bank Rec",
+            "expression": "CALCULATE ( -SUM ( Cashbook[AmountDiff] ), Cashbook[MatchStatus] = \"Amount mismatch\", REMOVEFILTERS () )",
+            "formatString": "#,0.00",
+            "lineageTag": "f4592c29-65e5-492d-b97f-0f6f26a3bfaa"
+          },
+          {
+            "name": "Rec: Adjusted Book Balance",
+            "displayFolder": "5 Bank Rec",
+            "expression": "[Rec: Book Balance] + [Rec: Bank Items Not in Books] + [Rec: Cashbook Error Correction]",
+            "formatString": "#,0.00",
+            "lineageTag": "3afd8e4c-d888-479c-beb3-0f895fdc7dc1"
+          },
+          {
+            "name": "Rec: Difference",
+            "displayFolder": "5 Bank Rec",
+            "expression": "ROUND ( [Rec: Adjusted Bank Balance] - [Rec: Adjusted Book Balance], 2 )",
+            "formatString": "#,0.00",
+            "lineageTag": "735c2410-dd2d-4c09-8f5c-45f17e187e09"
+          },
+          {
+            "name": "Rec: Status",
+            "displayFolder": "5 Bank Rec",
+            "expression": "IF ( ABS ( [Rec: Difference] ) < 0.01, \"RECONCILED\", \"NOT RECONCILED\" )",
+            "formatString": "General",
+            "lineageTag": "1c7eef75-69d8-4628-b73f-19d32c05d788"
+          },
+          {
+            "name": "Rec: Exceptions",
+            "displayFolder": "5 Bank Rec",
+            "expression": "COUNTROWS ( Rec_Exceptions )",
+            "formatString": "0",
+            "lineageTag": "3679bfd7-557e-4733-9395-3cffdc8d7368"
+          },
+          {
+            "name": "Exception Amount",
+            "displayFolder": "5 Bank Rec",
+            "expression": "SUM ( Rec_Exceptions[Amount] )",
+            "formatString": "#,0.00",
+            "lineageTag": "62fbc27b-7f41-4fe7-9980-1e7f4e79937b"
+          },
+          {
+            "name": "Forecast Inflows",
+            "displayFolder": "6 Forecast",
+            "expression": "VAR rd = MAX ( Settings[ReportDate] ) VAR fs = rd + 1 VAR fe = EOMONTH ( rd, 1 ) VAR dueIn = CALCULATE ( SUM ( Sales[Outstanding] ), REMOVEFILTERS (), Sales[DueDate] >= fs, Sales[DueDate] <= fe ) VAR b1 = CALCULATE ( SUM ( Sales[Outstanding] ), REMOVEFILTERS (), Sales[AgeingBucket] = \"1-30\" ) VAR b2 = CALCULATE ( SUM ( Sales[Outstanding] ), REMOVEFILTERS (), Sales[AgeingBucket] = \"31-60\" ) VAR b3 = CALCULATE ( SUM ( Sales[Outstanding] ), REMOVEFILTERS (), Sales[AgeingBucket] = \"61-90\" ) VAR b4 = CALCULATE ( SUM ( Sales[Outstanding] ), REMOVEFILTERS (), Sales[AgeingBucket] = \"90+\" ) RETURN dueIn * MAX ( Settings[Coll_DueInMonth] ) + b1 * MAX ( Settings[Coll_1_30] ) + b2 * MAX ( Settings[Coll_31_60] ) + b3 * MAX ( Settings[Coll_61_90] ) + b4 * MAX ( Settings[Coll_90Plus] )",
+            "formatString": "#,0",
+            "lineageTag": "c934688b-306f-4e78-a655-0ef3c6d24515"
+          },
+          {
+            "name": "Forecast GST Payable",
+            "displayFolder": "6 Forecast",
+            "expression": "MAX ( 0, CALCULATE ( SUM ( Sales[Tax] ), REMOVEFILTERS () ) - CALCULATE ( SUM ( Bills[Tax] ), REMOVEFILTERS () ) - CALCULATE ( SUM ( Expenses[Tax] ), REMOVEFILTERS () ) - CALCULATE ( SUM ( Cashbook[Credit] ), REMOVEFILTERS (), Cashbook[TxnType] = \"GST Payment\" ) )",
+            "formatString": "#,0.00",
+            "lineageTag": "9dbddc0d-0cfb-4e3a-971b-48cc6a775c18"
+          },
+          {
+            "name": "Forecast Outflows",
+            "displayFolder": "6 Forecast",
+            "expression": "VAR rd = MAX ( Settings[ReportDate] ) VAR fs = rd + 1 VAR fe = EOMONTH ( rd, 1 ) VAR n = MAX ( Settings[RecurringMonths] ) VAR apDue = CALCULATE ( SUM ( Bills[Outstanding] ), REMOVEFILTERS (), Bills[DueDate] >= fs, Bills[DueDate] <= fe ) VAR apOver = CALCULATE ( SUM ( Bills[Outstanding] ), REMOVEFILTERS (), Bills[OverdueDays] > 0 ) VAR recurring = CALCULATE ( SUM ( Expenses[Total] ), REMOVEFILTERS (), Expenses[Category] IN { \"Salaries & Wages\", \"Rent\", \"Utilities\", \"Software Subscriptions\", \"Digital Advertising\", \"Finance Cost - Loan Interest\", \"Bank Charges\" }, Expenses[Date] >= EDATE ( fs, -n ), Expenses[Date] <= rd ) / n VAR recAdj = - ( [Rec: Adjusted Book Balance] - [Rec: Book Balance] ) RETURN apDue * MAX ( Settings[Pay_DueInMonth] ) + apOver * MAX ( Settings[Pay_Overdue] ) + recurring + [Forecast GST Payable] + MAX ( Settings[ProjectSpend] ) + recAdj",
+            "formatString": "#,0",
+            "lineageTag": "78fbe234-6968-4125-b74f-8792a22ea76b"
+          },
+          {
+            "name": "Forecast Closing Cash",
+            "displayFolder": "6 Forecast",
+            "expression": "[Rec: Book Balance] + [Forecast Inflows] - [Forecast Outflows]",
+            "formatString": "#,0",
+            "lineageTag": "20602d2e-92dc-4838-86a9-95677c8dcb16"
+          },
+          {
+            "name": "Duplicate Invoices",
+            "displayFolder": "7 Data Quality",
+            "expression": "COUNTROWS ( DQ_Duplicate_Invoices ) + 0",
+            "formatString": "0",
+            "lineageTag": "cf262071-a10a-43ac-8748-743a66fa5041"
+          },
+          {
+            "name": "Invoices Loaded",
+            "displayFolder": "7 Data Quality",
+            "expression": "COUNTROWS ( Sales )",
+            "formatString": "0",
+            "lineageTag": "962384d0-e0b0-404b-8f20-5cfe7b125d10"
+          },
+          {
+            "name": "Sales Total incl GST",
+            "displayFolder": "7 Data Quality",
+            "expression": "SUM ( Sales[Total] )",
+            "formatString": "#,0.00",
+            "lineageTag": "5d8961ab-fcfc-40ed-bec5-961f1f8b3ba6"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "_Measures",
+            "mode": "import",
+            "source": {
+              "expression": [
+                "let",
+                "    Source = #table(type table [Blank = text], {})",
+                "in",
+                "    Source"
+              ],
+              "type": "m"
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

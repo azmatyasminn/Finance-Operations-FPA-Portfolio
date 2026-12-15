@@ -1,0 +1,238 @@
+{
+  "version": "1.1.0",
+  "diagrams": [
+    {
+      "ordinal": 0,
+      "scrollPosition": {
+        "x": 0,
+        "y": 0
+      },
+      "nodes": [
+        {
+          "location": {
+            "x": 1633.6666497876492,
+            "y": 583.48748345114382
+          },
+          "nodeIndex": "_Measures",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 522.47256516204516,
+            "y": 675.26844069271613
+          },
+          "nodeIndex": "Bank_Statement",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 369.97990026004061,
+            "y": 1143.4774677419789
+          },
+          "nodeIndex": "Bills",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 732.16425038573072,
+            "y": 127.1553179170827
+          },
+          "nodeIndex": "Budget",
+          "size": {
+            "height": 176,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 971.53324659936209,
+            "y": 0
+          },
+          "nodeIndex": "Cashbook",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 772.18892730930349,
+            "y": 1290.9749669022876
+          },
+          "nodeIndex": "Customer",
+          "size": {
+            "height": 176,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 457.04949971434348,
+            "y": 64.840164754687407
+          },
+          "nodeIndex": "Department",
+          "size": {
+            "height": 128,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 569.32421955009954,
+            "y": 354.31979768510837
+          },
+          "nodeIndex": "DimDate",
+          "size": {
+            "height": 248,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 2839.4301276065203,
+            "y": 633.48748345114382
+          },
+          "nodeIndex": "DQ_Duplicate_Invoices",
+          "size": {
+            "height": 200,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 120.26353811278247,
+            "y": 801.588046541315
+          },
+          "nodeIndex": "Expenses",
+          "size": {
+            "height": 272,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 3241.3512868794774,
+            "y": 657.48748345114382
+          },
+          "nodeIndex": "Opening_Balances",
+          "size": {
+            "height": 152,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 1020.1514838377049,
+            "y": 778.080910713963
+          },
+          "nodeIndex": "Payments",
+          "size": {
+            "height": 224,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 816.24839322861226,
+            "y": 361.04919180395018
+          },
+          "nodeIndex": "PnL_Entries",
+          "size": {
+            "height": 272,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 2437.5089683335632,
+            "y": 621.48748345114382
+          },
+          "nodeIndex": "Rec_Exceptions",
+          "size": {
+            "height": 224,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 0,
+            "y": 47.179028820120266
+          },
+          "nodeIndex": "Receipts",
+          "size": {
+            "height": 224,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 201.63641524410872,
+            "y": 439.38805586938304
+          },
+          "nodeIndex": "Sales",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 2035.5878090606061,
+            "y": 583.48748345114382
+          },
+          "nodeIndex": "Settings",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 1231.7454905146924,
+            "y": 537.89452315551057
+          },
+          "nodeIndex": "Vendor",
+          "size": {
+            "height": 176,
+            "width": 234
+          },
+          "zIndex": 0
+        }
+      ],
+      "name": "All tables",
+      "zoomValue": 100,
+      "pinKeyFieldsToTop": false,
+      "showExtraHeaderInfo": false,
+      "hideKeyFieldsWhenCollapsed": false,
+      "tablesLocked": false
+    }
+  ],
+  "selectedDiagram": "All tables",
+  "defaultDiagram": "All tables"
+}

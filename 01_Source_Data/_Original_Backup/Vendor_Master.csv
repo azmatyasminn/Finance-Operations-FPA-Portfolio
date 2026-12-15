@@ -1,0 +1,16 @@
+VendorID,VendorName,Category,PaymentTerms
+VEND-001,Surat Textile Mills Supply,Inventory - Apparel,60
+VEND-002,Ludhiana Knitwear Co.,Inventory - Apparel,45
+VEND-003,Jaipur Handloom House,Inventory - Home Furnishing,45
+VEND-004,Moradabad Brass & Decor Works,Inventory - Home Decor,60
+VEND-005,Coimbatore Kitchenware Works,Inventory - Kitchenware,45
+VEND-006,Delhi Electro Accessories,Inventory - Electronics Accessories,30
+VEND-007,Agra Footwear Traders,Inventory - Footwear,45
+VEND-008,SwiftRoute Logistics,Freight & Logistics,30
+VEND-009,Konkan Cargo Movers,Freight & Logistics,30
+VEND-010,Last Mile Express Services,Freight & Logistics,15
+VEND-011,PackRight Corrugators,Packaging,30
+VEND-012,EcoWrap Packaging,Packaging,30
+VEND-013,Brandwave Digital Agency,Marketing Services,30
+VEND-014,Pixel Mantra Creatives,Marketing Services,30
+VEND-015,CloudNine IT Services,IT Services,15

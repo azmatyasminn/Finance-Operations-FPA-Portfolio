@@ -1,0 +1,50 @@
+KPIs
+EVALUATE ROW ( "Revenue", [Revenue], "COGS", [COGS], "GrossProfit", [Gross Profit], "Opex", [Operating Expenses], "OpProfit", [Operating Profit],
+ "FinanceCost", [Finance Cost], "PBT", [Profit Before Tax], "Tax", [Tax Provision], "NetProfit", [Net Profit],
+ "ARBilled", SUM ( Sales[Total] ), "ARReceived", SUM ( Sales[Received] ), "AR", [AR Outstanding], "AROverdue", [AR Overdue],
+ "APBilled", SUM ( Bills[Total] ), "APPaid", SUM ( Bills[Paid] ), "AP", [AP Outstanding], "APOverdue", [AP Overdue],
+ "ClosingCash", [Closing Cash], "BankClosing", [Bank Closing Balance], "Inflows", [Cash Inflows], "Outflows", [Cash Outflows],
+ "RecBank", [Rec: Bank Balance], "RecDIT", [Rec: Deposits in Transit], "RecOC", [Rec: Outstanding Cheques], "RecAdjBank", [Rec: Adjusted Bank Balance],
+ "RecBook", [Rec: Book Balance], "RecBankOnly", [Rec: Bank Items Not in Books], "RecCorrection", [Rec: Cashbook Error Correction],
+ "RecAdjBook", [Rec: Adjusted Book Balance], "RecDiff", [Rec: Difference], "RecStatus", [Rec: Status], "RecExceptions", [Rec: Exceptions],
+ "FcInflows", [Forecast Inflows], "FcOutflows", [Forecast Outflows], "FcGST", [Forecast GST Payable], "FcClosing", [Forecast Closing Cash],
+ "RevBudget", [Revenue Budget], "RevVarPct", [Revenue Variance %], "ExpBudget", [Expense Budget], "ActualExp", [Actual Expense], "ExpVarPct", [Expense Variance %],
+ "Invoices", [Invoices Loaded], "Duplicates", [Duplicate Invoices] )
+---
+Monthly
+EVALUATE SUMMARIZECOLUMNS ( DimDate[MonthKey], "Revenue", [Revenue], "COGS", [COGS], "Opex", [Operating Expenses], "FinanceCost", [Finance Cost],
+ "PBT", [Profit Before Tax], "NetProfit", [Net Profit], "RevBudget", [Revenue Budget], "Inflows", [Cash Inflows], "Outflows", [Cash Outflows],
+ "OpeningCash", [Opening Cash], "ClosingCash", [Closing Cash], "BankClosing", [Bank Closing Balance] )
+ORDER BY DimDate[MonthKey]
+---
+AR ageing
+EVALUATE SUMMARIZECOLUMNS ( Sales[AgeingBucket], "Amount", [AR Outstanding], "Docs", CALCULATE ( COUNTROWS ( Sales ), Sales[Outstanding] > 0 ) )
+---
+AP ageing
+EVALUATE SUMMARIZECOLUMNS ( Bills[AgeingBucket], "Amount", [AP Outstanding], "Docs", CALCULATE ( COUNTROWS ( Bills ), Bills[Outstanding] > 0 ) )
+---
+Department budget
+EVALUATE SUMMARIZECOLUMNS ( Department[DepartmentID], "Budget", [Expense Budget], "Actual", [Actual Expense], "VarPct", [Expense Variance %], "Status", [Expense Status] )
+---
+PnL lines
+EVALUATE SUMMARIZECOLUMNS ( PnL_Entries[Line], "Amount", [P&L Amount] )
+---
+Customer outstanding
+EVALUATE SUMMARIZECOLUMNS ( Customer[CustomerID], "Outstanding", [AR Outstanding] )
+---
+Vendor outstanding
+EVALUATE SUMMARIZECOLUMNS ( Vendor[VendorID], "Outstanding", [AP Outstanding] )
+---
+Row counts
+EVALUATE ROW ( "Vendor_Master", COUNTROWS ( Vendor ), "Customer_Master", COUNTROWS ( Customer ), "Department_Master", COUNTROWS ( Department ),
+ "Sales_Invoices", COUNTROWS ( Sales ), "Customer_Receipts", COUNTROWS ( Receipts ), "Vendor_Invoices", COUNTROWS ( Bills ),
+ "Vendor_Payments", COUNTROWS ( Payments ), "Expenses", COUNTROWS ( Expenses ), "Bank_Statement", COUNTROWS ( Bank_Statement ),
+ "Cashbook", COUNTROWS ( Cashbook ), "Monthly_Budget", COUNTROWS ( Budget ), "Opening_Balances", COUNTROWS ( Opening_Balances ) )
+---
+Reconciling items
+EVALUATE SELECTCOLUMNS ( Rec_Exceptions, "Reference", Rec_Exceptions[Reference], "Amount", Rec_Exceptions[Amount], "Status", Rec_Exceptions[Status] )
+---
+Planted cases
+EVALUATE UNION (
+ SELECTCOLUMNS ( FILTER ( Sales, Sales[InvoiceID] IN { "INV-2526-0063", "INV-2526-0055" } ), "Doc", Sales[InvoiceID], "Total", Sales[Total], "Allocated", Sales[Received], "Outstanding", Sales[Outstanding], "OverdueDays", Sales[OverdueDays], "Status", Sales[Status] ),
+ SELECTCOLUMNS ( FILTER ( Bills, Bills[BillID] IN { "BILL-2526-0062", "BILL-2526-0044" } ), "Doc", Bills[BillID], "Total", Bills[Total], "Allocated", Bills[Paid], "Outstanding", Bills[Outstanding], "OverdueDays", Bills[OverdueDays], "Status", Bills[Status] ) )

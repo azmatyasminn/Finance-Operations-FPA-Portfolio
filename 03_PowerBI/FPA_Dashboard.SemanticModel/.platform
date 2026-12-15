@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "SemanticModel",
+    "displayName": "FPA_Dashboard"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "7171c76f-3537-5e5f-8420-e14ba178c8d7"
+  }
+}

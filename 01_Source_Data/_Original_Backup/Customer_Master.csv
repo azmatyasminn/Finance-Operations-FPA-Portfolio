@@ -1,0 +1,19 @@
+CustomerID,CustomerName,Segment,CreditTerms
+CUST-001,Sundaram Wholesale Traders,Wholesale,45
+CUST-002,Mehta Distribution Co.,Wholesale,45
+CUST-003,Kaveri Agencies,Wholesale,30
+CUST-004,Rathore Trading House,Wholesale,45
+CUST-005,Lakshmi Wholesale Mart,Wholesale,30
+CUST-006,Deccan Retail Supply,Wholesale,45
+CUST-007,Nilgiri Lane Franchise - Pune,Franchise Store,30
+CUST-008,Nilgiri Lane Franchise - Indore,Franchise Store,30
+CUST-009,Nilgiri Lane Franchise - Kochi,Franchise Store,30
+CUST-010,Nilgiri Lane Franchise - Jaipur,Franchise Store,30
+CUST-011,Nilgiri Lane Franchise - Lucknow,Franchise Store,30
+CUST-012,Tarang Events & Gifting,Corporate,30
+CUST-013,Vedanshi Corporate Services,Corporate,30
+CUST-014,Kalpavriksh Hospitality,Corporate,45
+CUST-015,Moksha Wellness Pvt. Ltd.,Corporate,30
+CUST-016,ShopSetu Marketplace,Marketplace Partner,15
+CUST-017,KartKhazana Online,Marketplace Partner,15
+CUST-018,Bazaarwala Digital,Marketplace Partner,15

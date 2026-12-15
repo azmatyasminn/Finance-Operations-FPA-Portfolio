@@ -1,0 +1,116 @@
+### TABLES
+[n]
+Customer
+Vendor
+Department
+Opening_Balances
+Sales
+DQ_Duplicate_Invoices
+Receipts
+Bills
+Payments
+Expenses
+Bank_Statement
+Cashbook
+Budget
+DimDate
+Settings
+PnL_Entries
+Rec_Exceptions
+_Measures
+### MEASURES
+[n]	[e]
+Revenue	SUM ( Sales[NetAmount] )
+COGS	CALCULATE ( SUM ( Bills[NetAmount] ), Bills[Category] = "Inventory Purchase" )
+Gross Profit	[Revenue] - [COGS]
+Gross Margin %	DIVIDE ( [Gross Profit], [Revenue] )
+Operating Expenses	CALCULATE ( SUM ( Bills[NetAmount] ), Bills[Category] <> "Inventory Purchase" ) + CALCULATE ( SUM ( Expenses[Amount] ), Expenses[Category] <> "Finance Cost - Loan Interest" )
+Operating Profit	[Gross Profit] - [Operating Expenses]
+Operating Margin %	DIVIDE ( [Operating Profit], [Revenue] )
+Finance Cost	CALCULATE ( SUM ( Expenses[Amount] ), Expenses[Category] = "Finance Cost - Loan Interest" )
+Profit Before Tax	[Operating Profit] - [Finance Cost]
+Tax Provision	[Profit Before Tax] * MAX ( Settings[TaxRate] )
+Net Profit	[Profit Before Tax] - [Tax Provision]
+Net Margin %	DIVIDE ( [Net Profit], [Revenue] )
+P&L Amount	SUM ( PnL_Entries[SignedAmount] )
+AR Outstanding	SUM ( Sales[Outstanding] )
+AR Overdue	CALCULATE ( SUM ( Sales[Outstanding] ), Sales[OverdueDays] > 0 )
+AR Overdue %	DIVIDE ( [AR Overdue], [AR Outstanding] )
+AR Max Days Overdue	MAX ( Sales[OverdueDays] )
+DSO (days)	DIVIDE ( [AR Outstanding], SUM ( Sales[Total] ) ) * 365
+AP Outstanding	SUM ( Bills[Outstanding] )
+AP Overdue	CALCULATE ( SUM ( Bills[Outstanding] ), Bills[OverdueDays] > 0 )
+AP Overdue %	DIVIDE ( [AP Overdue], [AP Outstanding] )
+AP Max Days Overdue	MAX ( Bills[OverdueDays] )
+DPO (days)	DIVIDE ( [AP Outstanding], SUM ( Bills[Total] ) ) * 365
+Revenue Budget	SUM ( Budget[RevenueBudget] )
+Revenue Variance	[Revenue] - [Revenue Budget]
+Revenue Variance %	IF ( [Revenue Budget] = 0, BLANK (), DIVIDE ( [Revenue Variance], [Revenue Budget] ) )
+Expense Budget	SUM ( Budget[ExpenseBudget] )
+Actual Expense	SUM ( Bills[NetAmount] ) + SUM ( Expenses[Amount] )
+Expense Variance	[Actual Expense] - [Expense Budget]
+Expense Variance %	IF ( [Expense Budget] = 0, BLANK (), DIVIDE ( [Expense Variance], [Expense Budget] ) )
+Expense Status	IF ( [Expense Budget] = 0, IF ( [Actual Expense] > 0, "Unbudgeted spend", BLANK () ), IF ( [Expense Variance] <= 0, "Favourable", "Unfavourable" ) )
+Cash Inflows	SUM ( Cashbook[Debit] )
+Cash Outflows	SUM ( Cashbook[Credit] )
+Net Cash Flow	[Cash Inflows] - [Cash Outflows]
+Opening Cash	VAR d0 = MIN ( DimDate[Date] ) RETURN CALCULATE ( SUM ( Opening_Balances[OpeningAmount] ), Opening_Balances[Account] = "Cash at Bank - Cashbook" ) + CALCULATE ( SUM ( Cashbook[Debit] ) - SUM ( Cashbook[Credit] ), DimDate[Date] < d0, REMOVEFILTERS ( DimDate ) )
+Closing Cash	VAR d1 = MAX ( DimDate[Date] ) RETURN CALCULATE ( SUM ( Opening_Balances[OpeningAmount] ), Opening_Balances[Account] = "Cash at Bank - Cashbook" ) + CALCULATE ( SUM ( Cashbook[Debit] ) - SUM ( Cashbook[Credit] ), DimDate[Date] <= d1, REMOVEFILTERS ( DimDate ) )
+Bank Closing Balance	VAR d1 = MAX ( DimDate[Date] ) RETURN CALCULATE ( SUM ( Opening_Balances[OpeningAmount] ), Opening_Balances[Account] = "Cash at Bank - Bank Statement" ) + CALCULATE ( SUM ( Bank_Statement[Credit] ) - SUM ( Bank_Statement[Debit] ), DimDate[Date] <= d1, REMOVEFILTERS ( DimDate ) )
+Book vs Bank Difference	[Closing Cash] - [Bank Closing Balance]
+Rec: Bank Balance	CALCULATE ( SUM ( Opening_Balances[OpeningAmount] ), Opening_Balances[Account] = "Cash at Bank - Bank Statement" ) + CALCULATE ( SUM ( Bank_Statement[Credit] ) - SUM ( Bank_Statement[Debit] ), REMOVEFILTERS () )
+Rec: Deposits in Transit	CALCULATE ( SUM ( Cashbook[Debit] ), Cashbook[MatchStatus] = "Deposit in transit", REMOVEFILTERS () )
+Rec: Outstanding Cheques	CALCULATE ( SUM ( Cashbook[Credit] ), Cashbook[MatchStatus] = "Outstanding cheque", REMOVEFILTERS () )
+Rec: Adjusted Bank Balance	[Rec: Bank Balance] + [Rec: Deposits in Transit] - [Rec: Outstanding Cheques]
+Rec: Book Balance	CALCULATE ( SUM ( Opening_Balances[OpeningAmount] ), Opening_Balances[Account] = "Cash at Bank - Cashbook" ) + CALCULATE ( SUM ( Cashbook[Debit] ) - SUM ( Cashbook[Credit] ), REMOVEFILTERS () )
+Rec: Bank Items Not in Books	CALCULATE ( SUM ( Bank_Statement[Credit] ) - SUM ( Bank_Statement[Debit] ), Bank_Statement[InBook] = 0, REMOVEFILTERS () )
+Rec: Cashbook Error Correction	CALCULATE ( -SUM ( Cashbook[AmountDiff] ), Cashbook[MatchStatus] = "Amount mismatch", REMOVEFILTERS () )
+Rec: Adjusted Book Balance	[Rec: Book Balance] + [Rec: Bank Items Not in Books] + [Rec: Cashbook Error Correction]
+Rec: Difference	ROUND ( [Rec: Adjusted Bank Balance] - [Rec: Adjusted Book Balance], 2 )
+Rec: Status	IF ( ABS ( [Rec: Difference] ) < 0.01, "RECONCILED", "NOT RECONCILED" )
+Rec: Exceptions	COUNTROWS ( Rec_Exceptions )
+Exception Amount	SUM ( Rec_Exceptions[Amount] )
+Forecast Inflows	VAR rd = MAX ( Settings[ReportDate] ) VAR fs = rd + 1 VAR fe = EOMONTH ( rd, 1 ) VAR dueIn = CALCULATE ( SUM ( Sales[Outstanding] ), REMOVEFILTERS (), Sales[DueDate] >= fs, Sales[DueDate] <= fe ) VAR b1 = CALCULATE ( SUM ( Sales[Outstanding] ), REMOVEFILTERS (), Sales[AgeingBucket] = "1-30" ) VAR b2 = CALCULATE ( SUM ( Sales[Outstanding] ), REMOVEFILTERS (), Sales[AgeingBucket] = "31-60" ) VAR b3 = CALCULATE ( SUM ( Sales[Outstanding] ), REMOVEFILTERS (), Sales[AgeingBucket] = "61-90" ) VAR b4 = CALCULATE ( SUM ( Sales[Outstanding] ), REMOVEFILTERS (), Sales[AgeingBucket] = "90+" ) RETURN dueIn * MAX ( Settings[Coll_DueInMonth] ) + b1 * MAX ( Settings[Coll_1_30] ) + b2 * MAX ( Settings[Coll_31_60] ) + b3 * MAX ( Settings[Coll_61_90] ) + b4 * MAX ( Settings[Coll_90Plus] )
+Forecast GST Payable	MAX ( 0, CALCULATE ( SUM ( Sales[Tax] ), REMOVEFILTERS () ) - CALCULATE ( SUM ( Bills[Tax] ), REMOVEFILTERS () ) - CALCULATE ( SUM ( Expenses[Tax] ), REMOVEFILTERS () ) - CALCULATE ( SUM ( Cashbook[Credit] ), REMOVEFILTERS (), Cashbook[TxnType] = "GST Payment" ) )
+Forecast Outflows	VAR rd = MAX ( Settings[ReportDate] ) VAR fs = rd + 1 VAR fe = EOMONTH ( rd, 1 ) VAR n = MAX ( Settings[RecurringMonths] ) VAR apDue = CALCULATE ( SUM ( Bills[Outstanding] ), REMOVEFILTERS (), Bills[DueDate] >= fs, Bills[DueDate] <= fe ) VAR apOver = CALCULATE ( SUM ( Bills[Outstanding] ), REMOVEFILTERS (), Bills[OverdueDays] > 0 ) VAR recurring = CALCULATE ( SUM ( Expenses[Total] ), REMOVEFILTERS (), Expenses[Category] IN { "Salaries & Wages", "Rent", "Utilities", "Software Subscriptions", "Digital Advertising", "Finance Cost - Loan Interest", "Bank Charges" }, Expenses[Date] >= EDATE ( fs, -n ), Expenses[Date] <= rd ) / n VAR recAdj = - ( [Rec: Adjusted Book Balance] - [Rec: Book Balance] ) RETURN apDue * MAX ( Settings[Pay_DueInMonth] ) + apOver * MAX ( Settings[Pay_Overdue] ) + recurring + [Forecast GST Payable] + MAX ( Settings[ProjectSpend] ) + recAdj
+Forecast Closing Cash	[Rec: Book Balance] + [Forecast Inflows] - [Forecast Outflows]
+Duplicate Invoices	COUNTROWS ( DQ_Duplicate_Invoices ) + 0
+Invoices Loaded	COUNTROWS ( Sales )
+Sales Total incl GST	SUM ( Sales[Total] )
+### RELS
+[from]	[fc]	[to]	[tc]	[active]
+22	94	10	80	True
+22	95	49	177	True
+28	113	22	93	True
+31	118	13	84	True
+31	121	16	88	True
+31	119	49	177	True
+34	134	31	117	True
+37	140	16	88	True
+37	139	49	177	True
+46	174	16	88	True
+46	173	49	177	True
+43	159	49	177	True
+40	147	49	177	True
+55	196	49	177	True
+55	197	16	88	True
+### ROWCOUNTS
+[Value1]	[Value2]
+Customer	18
+Vendor	15
+Department	6
+Opening_Balances	7
+Sales	71
+DQ_Duplicate_Invoices	1
+Receipts	66
+Bills	68
+Payments	63
+Expenses	146
+Bank_Statement	281
+Cashbook	283
+Budget	72
+DimDate	365
+Settings	1
+PnL_Entries	285
+Rec_Exceptions	7
+_Measures	

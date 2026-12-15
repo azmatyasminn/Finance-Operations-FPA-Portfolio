@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Report",
+    "displayName": "FPA_Dashboard"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "19a3aac9-c1ec-5cf7-968e-cffa36316315"
+  }
+}
