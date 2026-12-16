@@ -18,7 +18,7 @@ https://www.linkedin.com/in/azmat-yasmin-6b0318253/  ·  https://github.com/azma
 
 ## Option A — Finance Operations / Accounts roles (AP, AR, R2R, treasury)
 
-**Finance Operations & FP&A Reporting Prototype** | Excel, Power BI | December 2025  ·  https://github.com/azmatyasminn
+**Finance Operations & FP&A Reporting Prototype** | Excel, Power BI | September 2026 – November 2026  ·  https://github.com/azmatyasminn
 *Built on synthetic transaction data for a fictional Indian retailer, with a separate Infosys annual-report analysis*
 
 - Built an end-to-end finance operations model from 12 linked source tables (979 transaction rows plus 72 monthly budget rows, FY 2025-26). It covers AP and AR ageing, bank reconciliation, expense analysis, P&L, budget vs actual and a cash-flow forecast.
@@ -28,7 +28,7 @@ https://www.linkedin.com/in/azmat-yasmin-6b0318253/  ·  https://github.com/azma
 
 ## Option B — FP&A / MIS / Financial analyst roles
 
-**Finance Operations & FP&A Reporting Prototype** | Excel, Power BI, DAX | December 2025  ·  https://github.com/azmatyasminn
+**Finance Operations & FP&A Reporting Prototype** | Excel, Power BI, DAX | September 2026 – November 2026  ·  https://github.com/azmatyasminn
 *Synthetic data for a fictional Indian retailer, with a separate analysis of publicly reported Infosys financials*
 
 - Designed a connected Excel model (25 sheets, 10,999 Excel 2013-compatible formulas: SUMIFS, INDEX-MATCH, SUMPRODUCT, named ranges) producing a monthly P&L, department budget-vs-actual variances and a next-month cash forecast driven by a single assumptions sheet.
@@ -38,7 +38,7 @@ https://www.linkedin.com/in/azmat-yasmin-6b0318253/  ·  https://github.com/azma
 
 ## Option C — Financial analysis / equity research / corporate finance roles (NEW)
 
-**Infosys Ltd — 3-year financial statement analysis (FY2024–FY2026)** | Excel, Python | December 2025  ·  https://github.com/azmatyasminn
+**Infosys Ltd — 3-year financial statement analysis (FY2024–FY2026)** | Excel, Python | September 2026 – November 2026  ·  https://github.com/azmatyasminn
 *Real public data: consolidated Ind AS statements from Infosys' Integrated Annual Reports 2024-25 and 2025-26 (NSE filings)*
 
 - Extracted 142 figures from the consolidated balance sheet, P&L and cash-flow statements into a source register that records the report, PDF page, printed page, note and the label as printed for every value.

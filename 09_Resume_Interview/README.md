@@ -6,7 +6,7 @@
 
 | File | Purpose |
 |---|---|
-| `Resume_Project_Section_v2.md` | **Use this one.** Copy-ready resume entries, personalised with your name, LinkedIn and GitHub (the email address is omitted in this public edition), and dated December 2025. It contains a contact header and three options: A for finance operations roles, B for FP&A / MIS roles, and C for the Infosys analysis. It also has a skills block, ATS keywords, a one-line headline, a LinkedIn "Projects" description, a 30-second spoken summary and a pre-send checklist. |
+| `Resume_Project_Section_v2.md` | **Use this one.** Copy-ready resume entries, personalised with your name, LinkedIn and GitHub (the email address is omitted in this public edition), and dated September 2026 – November 2026. It contains a contact header and three options: A for finance operations roles, B for FP&A / MIS roles, and C for the Infosys analysis. It also has a skills block, ATS keywords, a one-line headline, a LinkedIn "Projects" description, a 30-second spoken summary and a pre-send checklist. |
 | `Resume_Project_Section.md` | Original version, kept unchanged as the historical record. It still has the `[placeholders]` and the overstated "1,097 transactions" wording. **Do not send it.** |
 | `Interview_QA.md` | 28 interview questions with answers (AP, AR, bank reconciliation, P&L, budget vs actual, cash flow, Excel and Power BI, integrity questions) plus a quick formula sheet |
 
@@ -22,7 +22,7 @@ Details: `05_Reports/Final_Project_Audit_Report.md` §4.3 and §9.
 ## Before you send
 
 - Keep the words *synthetic* / *fictional* for Nilgiri Lane Retail; never present it as a real employer or client.
-- Be ready to explain the **December 2025** date. Option C analyses the Infosys 2025-26 annual report (year to March 2026), and the retail model forecasts April 2026; both are later than that date.
+- The project is dated **September 2026 – November 2026**, after the periods it analyses: the Infosys 2025-26 annual report (year to March 2026) and the retail model's April 2026 forecast.
 - Use only the ATS keywords and numbers you can explain. `Interview_QA.md` covers each one.
 
 ## Related

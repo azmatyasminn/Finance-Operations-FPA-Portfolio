@@ -37,7 +37,7 @@ An end-to-end Finance Operations and Financial Planning & Analysis (FP&A) report
 | MIS report (`05_Reports`) | Done: `MIS_Report_FY2025-26.md` |
 | Documentation (`06_Documentation`) | Done: `Project_Documentation.md`; test summary in `08_Testing/Test_Summary.md` |
 | Presentation (`07_Presentation`) | Done: 14-slide `FPA_Portfolio_Presentation_v2.pptx` with speaker notes, a limitations slide and your name and links; previews in `preview_v2/`. The original 13-slide deck is kept |
-| Resume & interview (`09_Resume_Interview`) | Done: `Resume_Project_Section_v2.md`, with your personal details filled in (dated December 2025), and 28 interview Q&As. The original resume section, with placeholders, is kept |
+| Resume & interview (`09_Resume_Interview`) | Done: `Resume_Project_Section_v2.md`, with your personal details filled in (dated September 2026 – November 2026), and 28 interview Q&As. The original resume section, with placeholders, is kept |
 | Final audit (`05_Reports`) | Done 05-Dec-2026: all 655 automated checks re-run and passed (59 + 299 + 297); evidence in `08_Testing/Rerun_2026-12-05/`. Re-run on 14-Dec-2026, after the PBIX export, and all passed again; evidence in `08_Testing/Rerun_2026-12-14/`. Final end-to-end audit on 15-Dec-2026: all suites passed again (59 / 59 on both workbooks, 299 / 299 on a fresh PBIX run, 297 / 297); evidence in `08_Testing/Rerun_2026-12-15/`. See `Final_Project_Audit_Report.md` §10–§11 |
 
 ## Which version to use
