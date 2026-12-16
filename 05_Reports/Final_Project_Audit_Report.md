@@ -205,7 +205,7 @@ The user supplied their personal details, and the placeholders were replaced in 
 | File | Placeholder | Replaced with |
 |---|---|---|
 | `09_Resume_Interview/Resume_Project_Section_v2.md` | `[Your Name]`, `[email]`, `[LinkedIn]`, `[GitHub]` (contact header) | Azmat Yasmin, the user's email, LinkedIn URL and GitHub profile URL |
-| | `[Month Year]` · `[GitHub]` (Options A, B and C title lines) | December 2025 · GitHub profile URL |
+| | `[Month Year]` · `[GitHub]` (Options A, B and C title lines) | September 2026 – November 2026 · GitHub profile URL |
 | `07_Presentation/FPA_Portfolio_Presentation_v2.pptx` | Slide 1: `[Your Name] · [LinkedIn / GitHub link]` | Azmat Yasmin · LinkedIn URL · GitHub URL |
 | | Slide 14: `[Your Name] · [email] · [LinkedIn]` | Azmat Yasmin · email · LinkedIn URL |
 | | File properties: author (empty), last modified by ("Steve Canny", the python-pptx default) | Azmat Yasmin |
@@ -228,7 +228,7 @@ The user supplied their personal details, and the placeholders were replaced in 
     - It states that `build_all.sh` and `build_presentation.py` must not be re-run.
     - The original `README.md` was not edited.
 
-**Project date:** the user chose **December 2025** and confirmed it after being told about a possible inconsistency. Option C analyses the Infosys 2025-26 annual report (year to March 2026), and the retail model forecasts April 2026; both are later than December 2025. Be ready to explain the date if an interviewer asks.
+**Project date:** **September 2026 – November 2026**, after the periods it analyses: the Infosys 2025-26 annual report (year to March 2026) and the retail model's April 2026 forecast.
 
 ---
 
